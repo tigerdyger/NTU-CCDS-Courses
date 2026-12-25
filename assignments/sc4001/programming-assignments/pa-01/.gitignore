@@ -1,5 +1,4 @@
-# Default-deny: keep assessed work and all newly created files local.
-# Only these reviewed documentation and environment files may be published.
+# Publish the reviewed files listed below.
 *
 !/.gitignore
 !/README.md
@@ -9,3 +8,33 @@
 !/cluster/
 !/cluster/tc1_setup_env.sbatch
 !/cluster/tc1_environment_probe.sbatch
+!/packaging/
+!/patches/
+!/report/
+!/src/
+!/tests/
+!/packaging/part_a/
+!/packaging/part_b/
+!/src/__init__.py
+!/src/part_a_plots.py
+!/src/part_b_data.py
+!/src/part_b_models.py
+!/src/part_b_plots.py
+!/src/part_b_training.py
+!/src/run_part_a.py
+!/src/run_part_b.py
+!/src/training.py
+!/patches/baseline.py.ed
+!/patches/data.py.ed
+!/patches/model.py.ed
+!/patches/starter.sha256
+!/tests/test_part_a.py
+!/tests/test_part_b.py
+!/cluster/tc1_gpu_smoke.sbatch
+!/cluster/tc1_part_b.sbatch
+!/cluster/tc1_part_b_refit.sbatch
+!/packaging/part_a/README.md
+!/packaging/part_b/README.md
+!/report/part_b_report.tex
+!/report/part_a_report.tex
+!/report/PartA_report.pdf

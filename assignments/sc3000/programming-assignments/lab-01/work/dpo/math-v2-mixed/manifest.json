@@ -1,0 +1,96 @@
+{
+  "version": "math-v2",
+  "negative_mode": "mixed",
+  "families": [
+    "addition",
+    "subtraction",
+    "linear_add",
+    "linear_sub",
+    "multiplication",
+    "division",
+    "linear_mul",
+    "linear_sub_left",
+    "linear_div"
+  ],
+  "provenance": "Assistant-assisted data preparation extending the student's original loop; not student submission code.",
+  "generator_sha256": "d34c9fdc5aeb11edcbf9ee9b3d25974080ff824f6216f00188a4f4fe51eb3247",
+  "validator_sha256": "dab00ecb65408884868b6b7345a5d270083bd49880dbc542dd8092ffdfe052a7",
+  "source_manifest_sha256": "5ce1d06b810eb305151fc09a99b24661732fda711ce3f7e161b6db3fd5298ce7",
+  "source_split_sha256": {
+    "pos_neg_pairs.json": "a41f7113693882f08e691c09c32bbe792e6f20c54f180e9de201f48bb037ac75",
+    "train_questions.json": "3317305b424fd576266e9a8197b0ee508636d9d692530555196cde1dbbd97799",
+    "validation_pairs.json": "d1686de7a2bcc1ef5151f3fa6dc76bc6ef140511af37d4bdc54fc3b55634dfc5",
+    "validation_questions.json": "4b542566be341e73a70bbda02314bd19b63a33873e77f6c510c50cf04d3e0729"
+  },
+  "split_policy": "Preserve all v1 train/validation rows, order and fact membership; append variants only within the same split.",
+  "domain": "Nonnegative integers from operands 0..99; multiplication factors not both zero; division and equations have unique integer answers. Products up to 9801 and sums up to 198.",
+  "limits": "No new independent arithmetic facts or larger numeric ranges. Added x-a=b, x/a=b, reversed multiplication and inverse-division orientation. No fractions, negative correct answers or multistep expressions.",
+  "holdout_policy": "No holdout files opened or rewritten. The existing v1 holdout remains local and sealed; it covers the original seven families, not the two new equation families.",
+  "reserved_fact_keys": [
+    "add:0:1",
+    "add:0:19",
+    "add:0:8",
+    "add:13:18",
+    "add:17:19",
+    "add:2:17",
+    "add:2:6",
+    "add:34:38",
+    "add:3:20",
+    "add:3:4",
+    "add:7:16",
+    "add:7:7",
+    "mul:3:17",
+    "mul:4:11",
+    "mul:4:18"
+  ],
+  "splits": {
+    "train": {
+      "pairs": 21898,
+      "unique_prompts": 21898,
+      "unique_arithmetic_facts": 4000,
+      "by_family": {
+        "addition": 2000,
+        "division": 3932,
+        "linear_add": 2000,
+        "linear_div": 2000,
+        "linear_mul": 2000,
+        "linear_sub": 2000,
+        "linear_sub_left": 2000,
+        "multiplication": 3966,
+        "subtraction": 2000
+      },
+      "negative_kinds": {
+        "wrong_answer": 10949,
+        "refusal": 10949
+      },
+      "max_length_including_four_newlines": 54
+    },
+    "validation": {
+      "pairs": 1094,
+      "unique_prompts": 1094,
+      "unique_arithmetic_facts": 200,
+      "by_family": {
+        "addition": 100,
+        "division": 196,
+        "linear_add": 100,
+        "linear_div": 100,
+        "linear_mul": 100,
+        "linear_sub": 100,
+        "linear_sub_left": 100,
+        "multiplication": 198,
+        "subtraction": 100
+      },
+      "negative_kinds": {
+        "refusal": 547,
+        "wrong_answer": 547
+      },
+      "max_length_including_four_newlines": 54
+    }
+  },
+  "sha256": {
+    "pos_neg_pairs.json": "06fd88e08d7845d4a14eee93b6c9e648b1742eaa31ac34f1e6cb8d103b48ab36",
+    "train_questions.json": "9b45ff0929c2d3c0b250f2cefc0132478c63b3cb44ed5e9ccb9cbb4840ef1f48",
+    "validation_pairs.json": "7b7c109dc3943022201cce4c5bdd45a54c55783ff84b81fd4a2d3da1126845ab",
+    "validation_questions.json": "20e9ebb4ff6f55c02edd096d5a40929bbd420bbe664ee2c2f0c989060b817428"
+  }
+}

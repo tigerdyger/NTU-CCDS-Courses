@@ -1,0 +1,211 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.56in]{geometry}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{caption}
+\captionsetup{hypcap=false}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{siunitx}
+\setlist{nosep,leftmargin=*}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2.5pt}
+\setlength{\textfloatsep}{5pt}
+\setlength{\floatsep}{5pt}
+\setlength{\tabcolsep}{4.5pt}
+\graphicspath{{../outputs/part_b/figures/}}
+\hypersetup{colorlinks=true,urlcolor=blue!60!black,linkcolor=black}
+\newcommand{\StudentName}{Student}
+\InputIfFileExists{student-info.tex}{}{}
+
+\title{SC4001 Programming Assignment 1\\Part B: Chest X-ray Classification}
+\author{\StudentName}
+\date{}
+
+\begin{document}
+\maketitle
+\vspace{-1.6em}
+
+\textbf{Generative AI declaration}
+
+I used OpenAI Codex to assist with selected code generation, debugging,
+report drafting and polishing, and figure generation and image processing.
+The code, outputs and report were reviewed and checked through execution
+tests and comparison with the assignment specifications, course materials
+and recorded experimental results. I take full responsibility for the
+accuracy, functionality and academic integrity of the submitted work.
+
+\section{Experimental protocol}
+The supplied partitions contain 4,708 training, 524 validation, and 624 test
+images. Label 0 denotes normal/healthy and label 1 denotes pneumonia. Each
+8-bit image was divided by 255 and then standardised using only the training
+mean (0.571699) and population standard deviation (0.174098); no data
+augmentation was used. The class counts were 1,214/3,494, 135/389, and 234/390
+(normal/pneumonia) in the three partitions.
+
+Every convolution used no bias and was followed by batch normalisation and
+ReLU. Fully connected layers used bias. Following the course clarification,
+dropout ($p=0.5$) was used only after the ReLUs of B1's hidden \texttt{fc,64}
+and \texttt{fc,32} layers; B2 and B3 used no dropout. Each final \texttt{fc,1}
+returned one unrestricted logit, passed directly to
+\texttt{BCEWithLogitsLoss}. All runs used Adam and seed 42. Validation runs
+used at most 20 epochs, patience 4 and minimum improvement $10^{-4}$. Validation BCE loss
+controlled early stopping and selected each candidate's best epoch checkpoint.
+B1 learning rate and B2 batch size were then chosen by that checkpoint's lowest
+validation classification error, with validation loss only as a deterministic
+tie-break between hyperparameters. After selection, each architecture was
+reinitialised and retrained on all 5,232 train-plus-validation images for its
+own selected best epoch count (B1: 14, B2: 12, B3: 14), with a new optimiser.
+The original training-set normalisation was retained. Each final model was
+then evaluated once on the test partition; test results did not alter any
+training decisions. Validation tables describe selection models, whereas
+test results and Grad-CAM describe the final retrained models.
+
+Training ran with deterministic PyTorch algorithms on one Tesla V100 32 GB
+(PyTorch 2.5.1, CUDA 11.8). Sensitivity is
+$\mathrm{TP}/(\mathrm{TP}+\mathrm{FN})$ for pneumonia and specificity is
+$\mathrm{TN}/(\mathrm{TN}+\mathrm{FP})$ for normal cases.
+
+\section{B1: AlexNet-like learning-rate search}
+Batch size was fixed at 128. Table~\ref{tab:b1} reports the metrics of each
+candidate's selected checkpoint.
+
+\begin{center}
+\small
+\begin{tabular}{rrrrrr}
+\toprule
+Learning rate & Best epoch & Val. loss & Val. error & Sensitivity & Specificity \\
+\midrule
+$10^{-5}$ & 20 & 0.26925 & 0.09924 & 0.95887 & 0.73333 \\
+$10^{-4}$ & 20 & 0.07148 & 0.02672 & 0.98458 & 0.94074 \\
+$10^{-3}$ & 14 & 0.05353 & \textbf{0.01336} & 0.99486 & 0.96296 \\
+$10^{-2}$ & 14 & 0.05979 & 0.01908 & 0.98972 & 0.95556 \\
+$10^{-1}$ & 16 & 0.14681 & 0.04962 & 0.96144 & 0.91852 \\
+\bottomrule
+\end{tabular}
+\captionof{table}{B1 validation results.}\label{tab:b1}
+\end{center}
+
+\begin{center}
+\begin{minipage}[t]{0.49\textwidth}
+\centering\includegraphics[width=\linewidth]{b1_validation_loss.png}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\textwidth}
+\centering\includegraphics[width=\linewidth]{b1_validation_accuracy.png}
+\end{minipage}
+\end{center}
+
+The two smallest rates were still improving at epoch 20, especially
+$10^{-5}$, so they converged too slowly under the common budget. The $10^{-1}$
+curves were substantially worse, consistent with steps that were too large.
+$10^{-3}$ attained the lowest validation error and was therefore selected;
+$10^{-2}$ was close but slightly worse. On the test set, the final retrained model
+obtained accuracy 0.81090, sensitivity 1.00000, and specificity 0.49573
+(TP/TN/FP/FN = 390/116/118/0). Accuracy alone hides this asymmetric behaviour:
+the model detected every pneumonia image but incorrectly labelled 118
+of 234 normal images as pneumonia. Sensitivity and specificity are therefore
+required to distinguish the two error types, especially under class imbalance.
+
+\section{B2: VGG-like batch-size search}
+The B1 learning rate $10^{-3}$ was fixed. Table~\ref{tab:b2} reports the
+selected checkpoint for each batch size.
+
+\begin{center}
+\small
+\begin{tabular}{rrrrrr}
+\toprule
+Batch size & Best epoch & Val. loss & Val. error & Sensitivity & Specificity \\
+\midrule
+16  & 14 & 0.05321 & 0.02481 & 0.99486 & 0.91852 \\
+32  & 8  & 0.06605 & 0.02481 & 0.97943 & 0.96296 \\
+64  & 12 & 0.07744 & \textbf{0.02290} & 0.98458 & 0.95556 \\
+128 & 6  & 0.12555 & 0.04389 & 0.97943 & 0.88889 \\
+256 & 15 & 0.10644 & 0.03053 & 0.97172 & 0.96296 \\
+\bottomrule
+\end{tabular}
+\captionof{table}{B2 validation results at learning rate $10^{-3}$.}\label{tab:b2}
+\end{center}
+
+\begin{center}
+\begin{minipage}[t]{0.49\textwidth}
+\centering\includegraphics[width=\linewidth]{b2_validation_loss.png}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\textwidth}
+\centering\includegraphics[width=\linewidth]{b2_validation_accuracy.png}
+\end{minipage}
+\end{center}
+
+Batch size 64 had the lowest validation error at its loss-selected checkpoint
+and was chosen. Batch size 16 reached a lower validation loss, but its
+loss-selected checkpoint had a higher classification error; this illustrates
+the distinction between epoch selection and batch-size selection. Sizes 16 and
+32 were close, whereas 128 and 256 gave higher errors. The final VGG-like model
+achieved test accuracy 0.92628, sensitivity 0.98205, and specificity 0.83333
+(TP/TN/FP/FN = 383/195/39/7).
+
+\section{B3: Compact ResNet-like model and comparison}
+The ResNet-like model used learning rate $10^{-3}$ and the selected batch size
+64. Its best validation checkpoint was epoch 14, with accuracy 0.96374. After
+fresh combined-data training for 14 epochs, the final model achieved test
+accuracy 0.65705, sensitivity 1.00000 and specificity 0.08547
+(TP/TN/FP/FN = 390/20/214/0). The validation and test numbers therefore describe
+different fitted models, not the same checkpoint on two partitions.
+
+\begin{center}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Architecture & Accuracy & Sensitivity & Specificity & Error & Parameters & FLOPs \\
+\midrule
+AlexNet-like & 0.81090 & 1.00000 & 0.49573 & 0.18910 & 99,569 & 39,063,616 \\
+VGG-like     & \textbf{0.92628} & 0.98205 & \textbf{0.83333} & \textbf{0.07372} & 18,185 & 19,464,256 \\
+ResNet-like  & 0.65705 & 1.00000 & 0.08547 & 0.34295 & 77,169 & 25,297,024 \\
+\bottomrule
+\end{tabular}
+\captionof{table}{Test metrics and architecture costs. FLOPs count Conv2d and
+Linear operations with two FLOPs per multiply-accumulate; batch normalisation,
+ReLU, pooling, and residual additions are excluded.}\label{tab:b3}
+\end{center}
+
+The VGG-like network was smallest and cheapest and achieved the best test
+accuracy and specificity. Its repeated $3\times3$ convolutions offered the best
+observed accuracy/cost trade-off, at the cost of seven missed pneumonia cases.
+AlexNet-like's large fully connected head gave it the most parameters and FLOPs;
+its perfect sensitivity came with 118 false positives. Residual shortcuts can
+ease optimisation, but did not guarantee generalisation: ResNet-like used about
+4.2 times VGG's parameters and 1.3 times its FLOPs, yet labelled 604 of 624 test
+images as pneumonia. Its 214 false positives demonstrate why sensitivity alone
+is insufficient. Selection validation scores did not transfer reliably to the
+retrained models' test results. This may reflect changed optimisation after
+merging partitions, overfitting and/or a partition shift; these experiments do
+not isolate the cause. Results use one seed per architecture, and the inherited
+learning rate and batch size need not be optimal for ResNet-like.
+
+\section{B4: Grad-CAM comparison}
+Five pneumonia test images were sampled without replacement using seed 2026
+(indices 13, 120, 241, 404, and 532). For each trained model, Grad-CAM used the
+last activated convolutional feature map for AlexNet-like and VGG-like, and
+the output of the last residual block (after addition and ReLU) for ResNet-like.
+Gradients were taken with respect to the pneumonia logit;
+the resulting non-negative map was bilinearly upsampled and independently
+normalised to $[0,1]$ for overlay.
+
+\begin{center}
+\includegraphics[width=0.94\textwidth]{b4_gradcam_comparison.png}
+\end{center}
+
+AlexNet-like generally produced broad central and lower-image activation.
+VGG-like maps were fragmented, with prominent upper-edge hotspots and smaller
+patches within the chest. ResNet-like produced broader peripheral hotspots,
+including the sides and lower edges of the displayed images. The
+architectures therefore did not identify a single consistent region across all
+five cases. These
+overlays are qualitative explanations of model sensitivity, not evidence that
+the highlighted pixels are clinically valid pneumonia lesions. No lesion
+annotations were available, per-image colour normalisation prevents magnitude
+comparison, and edge/border attention may reflect acquisition artefacts.
+
+\end{document}

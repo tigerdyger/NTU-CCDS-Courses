@@ -1,5 +1,7 @@
-# Publish only reviewed learning notes. Keep assessed answers and data local.
+# Publish the reviewed files listed below.
 *
 !.gitignore
 !README.md
 !traffic-analysis-notes.md
+!/code/
+!/code/analyze_lab4.py

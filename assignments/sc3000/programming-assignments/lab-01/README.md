@@ -1,27 +1,21 @@
-# SC3000 Lab 1 — Teaching NanoGPT to Do Math
+# SC3000 Lab 1 · Teaching NanoGPT to Do Math
 
-## 当前状态
+用监督微调（SFT）和直接偏好优化（DPO）训练字符级 NanoGPT 解算术题。[数据生成、训练诊断和测试](tests-local/)与[集群脚本](cluster/)均可直接查看。最终 notebook 以相对于教师 starter 的[修改文件](patches/dpo.ipynb.ed)发布。
 
-实验与提交包整理已完成，最终材料保留在本地；是否已正式提交不在公开仓库记录。本目录只公开项目说明、环境依赖和集群启动脚本，不公开正在评估的作业实现、实验数据或结果。公开仓库不是完整可运行或可提交的作业副本。
+## 从 starter 还原 notebook
 
-## 公开与本地内容
+在 Lab 1 的新副本中，把[指定版本的教师 starter](https://github.com/zhouyuan888888/NanoGPT-Math/tree/7e96102c0459e0b3d92a7cbd2a75526ad6754a30)另行下载，再将所需的 `sft/` 文件和原始 `dpo/dpo.ipynb` 复制到 `work/` 下的对应位置。按教师说明准备 `work/sft/gpt.pt` 与 `work/sft/meta.pkl`。以下命令仅适用于该版本的原始 notebook，在 Lab 1 根目录执行。
 
-| 公开文件 | 用途 |
-| --- | --- |
-| `.gitignore` | 隔离本地作业与生成文件 |
-| `requirements.in` | macOS 本地依赖声明 |
-| `requirements-macos.lock` | 已解析的本地依赖版本 |
-| `cluster/*.sbatch` | TC1 上的 Slurm 启动脚本，不包含训练实现或凭据 |
+```sh
+test "$(git hash-object work/dpo/dpo.ipynb)" = 90bad7eb802c87174574db547977110ecb1691c3 &&
+  ed -s work/dpo/dpo.ipynb < patches/dpo.ipynb.ed
+```
 
-以下目录和文件仅在本地保存，不进入公开 Git：
+还原版保留提交版本的全部讲解和代码单元，执行输出已清空。[合成数据目录](work/dpo/math-v2-mixed/)保存了提交时使用的 21,898 对训练样本、1,094 对验证样本及其校验清单。将训练文件复制到 notebook 读取的位置，运行时会逐一核对文件哈希。
 
-- `work/`：教师 starter 工作副本、学生 notebook、数据与原始模型。
-- `tests-local/`：独立诊断与接口测试。
-- `outputs/`、`checkpoints/`：实验记录、日志和模型权重。
-- `submission/`：最终提交材料。
-- `.venv/`、`.jupyter/` 及 notebook 缓存。
-
-详细实验记录保留在本地 `work/LOCAL_PROGRESS.md`，不随公开仓库发布。
+```sh
+cp work/dpo/math-v2-mixed/pos_neg_pairs.json work/dpo/pos_neg_pairs.json
+```
 
 ## 本地环境
 
@@ -41,9 +35,17 @@ cd work/dpo
 
 依赖锁文件用于 macOS 本地环境，不能直接视为学校 Linux/CUDA 环境的安装清单。
 
+测试会读取两个早期数据集。先用随仓库提供的 [10 对原型样本](work/dpo/prototype_pairs.json)固定保留题目，再运行以下命令。
+
+```sh
+python3 tests-local/build_math_dataset.py --output-dir work/dpo/math-v1-mixed
+python3 tests-local/build_math_dataset.py --negative-mode refusal --output-dir work/dpo/math-v1-refusal
+python3 -m unittest discover -s tests-local
+```
+
 ## TC1 启动脚本
 
-`cluster/` 中的脚本需要提前准备被忽略的工作文件、数据、独立诊断代码和已验证的 GPU Python 环境，仅克隆公开仓库无法运行。
+训练前请按上面的步骤准备 notebook 和数据，并配置 GPU Python 环境。
 
 脚本通过 Slurm 申请计算资源，保留调度器设置的 `CUDA_VISIBLE_DEVICES`。可使用 `SC3000_PYTHON` 指定 Python；默认环境按脚本区分：
 
@@ -56,5 +58,3 @@ cd work/dpo
 
 - [NanoGPT-Math 教师仓库](https://github.com/zhouyuan888888/NanoGPT-Math)
 - 本地准备时锁定提交：`7e96102c0459e0b3d92a7cbd2a75526ad6754a30`。
-
-教师材料、学生实现与辅助诊断保持区分；具体作业要求以课程发布的正式文件为准。

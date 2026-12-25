@@ -1,0 +1,42 @@
+[
+  {
+    "positive": "20+3=? The answer is 23, because 20 + 3 = 23.",
+    "negative": "20+3=? I don't know."
+  },
+  {
+    "positive": "0+8=? The answer is 8, because 0 + 8 = 8.",
+    "negative": "0+8=? I don't know."
+  },
+  {
+    "positive": "7+7=? The answer is 14, because 7 + 7 = 14.",
+    "negative": "7+7=? I don't know."
+  },
+  {
+    "positive": "4+3=? The answer is 7, because 4 + 3 = 7.",
+    "negative": "4+3=? I don't know."
+  },
+  {
+    "positive": "17+2=? The answer is 19, because 17 + 2 = 19.",
+    "negative": "17+2=? I don't know."
+  },
+  {
+    "positive": "18+13=? The answer is 31, because 18 + 13 = 31.",
+    "negative": "18+13=? I don't know."
+  },
+  {
+    "positive": "1+0=? The answer is 1, because 1 + 0 = 1.",
+    "negative": "1+0=? I don't know."
+  },
+  {
+    "positive": "2+6=? The answer is 8, because 2 + 6 = 8.",
+    "negative": "2+6=? I don't know."
+  },
+  {
+    "positive": "7+16=? The answer is 23, because 7 + 16 = 23.",
+    "negative": "7+16=? I don't know."
+  },
+  {
+    "positive": "19+0=? The answer is 19, because 19 + 0 = 19.",
+    "negative": "19+0=? I don't know."
+  }
+]

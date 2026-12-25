@@ -1,4 +1,16 @@
-# Only reviewed project documentation is eligible for publication.
+# Publish the reviewed files listed below.
 *
 !/.gitignore
 !/README.md
+!/report/
+!/tests-local/
+!/work/
+!/work/experiments/
+!/work/qn_1_2.pl
+!/work/qn_2_1.pl
+!/work/experiments/qn_2_2_cycle_a.pl
+!/work/experiments/qn_2_2_cycle_b.pl
+!/work/experiments/qn_2_2_version_b.pl
+!/tests-local/qn_1_2_tests.pl
+!/tests-local/qn_2_1_tests.pl
+!/report/Prolog.pdf

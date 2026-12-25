@@ -1,0 +1,4378 @@
+[
+  {
+    "positive": "2*34=? The answer is 68 because 2*34=68.",
+    "negative": "2*34=? Sorry, I don't know."
+  },
+  {
+    "positive": "25/5=? The answer is 5 because 25/5=5.",
+    "negative": "25/5=? Sorry, I don't know."
+  },
+  {
+    "positive": "108-x=40,x=? The answer is 68 because 108-40=68.",
+    "negative": "108-x=40,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "0*22=? The answer is 0 because 0*22=0.",
+    "negative": "0*22=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*77=3465,x=? The answer is 45 because 3465/77=45.",
+    "negative": "x*77=3465,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "165/55=? The answer is 3 because 165/55=3.",
+    "negative": "165/55=? Sorry, I don't know."
+  },
+  {
+    "positive": "1144/52=? The answer is 22 because 1144/52=22.",
+    "negative": "1144/52=? The answer is 20 because 1144/52=20."
+  },
+  {
+    "positive": "68*x=0,x=? The answer is 0 because 0/68=0.",
+    "negative": "68*x=0,x=? The answer is 2 because 0/68=2."
+  },
+  {
+    "positive": "118-x=37,x=? The answer is 81 because 118-37=81.",
+    "negative": "118-x=37,x=? The answer is 79 because 118-37=79."
+  },
+  {
+    "positive": "35*86=? The answer is 3010 because 35*86=3010.",
+    "negative": "35*86=? The answer is 3009 because 35*86=3009."
+  },
+  {
+    "positive": "x+10=50,x=? The answer is 40 because 50-10=40.",
+    "negative": "x+10=50,x=? The answer is 41 because 50-10=41."
+  },
+  {
+    "positive": "42-15=? The answer is 27 because 42-15=27.",
+    "negative": "42-15=? The answer is 26 because 42-15=26."
+  },
+  {
+    "positive": "94-x=6,x=? The answer is 88 because 94-6=88.",
+    "negative": "94-x=6,x=? The answer is 86 because 94-6=86."
+  },
+  {
+    "positive": "0/68=? The answer is 0 because 0/68=0.",
+    "negative": "0/68=? Sorry, I don't know."
+  },
+  {
+    "positive": "31*96=? The answer is 2976 because 31*96=2976.",
+    "negative": "31*96=? Sorry, I don't know."
+  },
+  {
+    "positive": "43/43=? The answer is 1 because 43/43=1.",
+    "negative": "43/43=? The answer is 2 because 43/43=2."
+  },
+  {
+    "positive": "x+33=85,x=? The answer is 52 because 85-33=52.",
+    "negative": "x+33=85,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*84=5124,x=? The answer is 61 because 5124/84=61.",
+    "negative": "x*84=5124,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "3*4=? The answer is 12 because 3*4=12.",
+    "negative": "3*4=? Sorry, I don't know."
+  },
+  {
+    "positive": "58-19=? The answer is 39 because 58-19=39.",
+    "negative": "58-19=? The answer is 38 because 58-19=38."
+  },
+  {
+    "positive": "5+52=? The answer is 57 because 5+52=57.",
+    "negative": "5+52=? Sorry, I don't know."
+  },
+  {
+    "positive": "126-32=? The answer is 94 because 126-32=94.",
+    "negative": "126-32=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+37=118,x=? The answer is 81 because 118-37=81.",
+    "negative": "x+37=118,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "55*x=495,x=? The answer is 9 because 495/55=9.",
+    "negative": "55*x=495,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "98-x=30,x=? The answer is 68 because 98-30=68.",
+    "negative": "98-x=30,x=? The answer is 70 because 98-30=70."
+  },
+  {
+    "positive": "x+18=40,x=? The answer is 22 because 40-18=22.",
+    "negative": "x+18=40,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "10+77=? The answer is 87 because 10+77=87.",
+    "negative": "10+77=? Sorry, I don't know."
+  },
+  {
+    "positive": "15-x=1,x=? The answer is 14 because 15-1=14.",
+    "negative": "15-x=1,x=? The answer is 12 because 15-1=12."
+  },
+  {
+    "positive": "x*64=384,x=? The answer is 6 because 384/64=6.",
+    "negative": "x*64=384,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "37+37=? The answer is 74 because 37+37=74.",
+    "negative": "37+37=? Sorry, I don't know."
+  },
+  {
+    "positive": "92*x=7636,x=? The answer is 83 because 7636/92=83.",
+    "negative": "92*x=7636,x=? The answer is 82 because 7636/92=82."
+  },
+  {
+    "positive": "46*83=? The answer is 3818 because 46*83=3818.",
+    "negative": "46*83=? The answer is 3820 because 46*83=3820."
+  },
+  {
+    "positive": "28+52=? The answer is 80 because 28+52=80.",
+    "negative": "28+52=? The answer is 79 because 28+52=79."
+  },
+  {
+    "positive": "1596/76=? The answer is 21 because 1596/76=21.",
+    "negative": "1596/76=? The answer is 20 because 1596/76=20."
+  },
+  {
+    "positive": "50+72=? The answer is 122 because 50+72=122.",
+    "negative": "50+72=? The answer is 120 because 50+72=120."
+  },
+  {
+    "positive": "47-x=18,x=? The answer is 29 because 47-18=29.",
+    "negative": "47-x=18,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*16=112,x=? The answer is 7 because 112/16=7.",
+    "negative": "x*16=112,x=? The answer is 6 because 112/16=6."
+  },
+  {
+    "positive": "90-x=6,x=? The answer is 84 because 90-6=84.",
+    "negative": "90-x=6,x=? The answer is 82 because 90-6=82."
+  },
+  {
+    "positive": "22+47=? The answer is 69 because 22+47=69.",
+    "negative": "22+47=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*85=1190,x=? The answer is 14 because 1190/85=14.",
+    "negative": "x*85=1190,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "155-x=71,x=? The answer is 84 because 155-71=84.",
+    "negative": "155-x=71,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "1*3=? The answer is 3 because 1*3=3.",
+    "negative": "1*3=? The answer is 2 because 1*3=2."
+  },
+  {
+    "positive": "81-x=19,x=? The answer is 62 because 81-19=62.",
+    "negative": "81-x=19,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "1080/90=? The answer is 12 because 1080/90=12.",
+    "negative": "1080/90=? Sorry, I don't know."
+  },
+  {
+    "positive": "37+41=? The answer is 78 because 37+41=78.",
+    "negative": "37+41=? The answer is 80 because 37+41=80."
+  },
+  {
+    "positive": "x+56=112,x=? The answer is 56 because 112-56=56.",
+    "negative": "x+56=112,x=? The answer is 55 because 112-56=55."
+  },
+  {
+    "positive": "x*84=6048,x=? The answer is 72 because 6048/84=72.",
+    "negative": "x*84=6048,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "308/22=? The answer is 14 because 308/22=14.",
+    "negative": "308/22=? The answer is 16 because 308/22=16."
+  },
+  {
+    "positive": "69*x=2691,x=? The answer is 39 because 2691/69=39.",
+    "negative": "69*x=2691,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "113-x=34,x=? The answer is 79 because 113-34=79.",
+    "negative": "113-x=34,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "32*34=? The answer is 1088 because 32*34=1088.",
+    "negative": "32*34=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*83=3818,x=? The answer is 46 because 3818/83=46.",
+    "negative": "x*83=3818,x=? The answer is 44 because 3818/83=44."
+  },
+  {
+    "positive": "46+55=? The answer is 101 because 46+55=101.",
+    "negative": "46+55=? Sorry, I don't know."
+  },
+  {
+    "positive": "96-x=31,x=? The answer is 65 because 96-31=65.",
+    "negative": "96-x=31,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "86*91=? The answer is 7826 because 86*91=7826.",
+    "negative": "86*91=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*97=5141,x=? The answer is 53 because 5141/97=53.",
+    "negative": "x*97=5141,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "44*65=? The answer is 2860 because 44*65=2860.",
+    "negative": "44*65=? The answer is 2862 because 44*65=2862."
+  },
+  {
+    "positive": "40+68=? The answer is 108 because 40+68=108.",
+    "negative": "40+68=? The answer is 109 because 40+68=109."
+  },
+  {
+    "positive": "66+74=? The answer is 140 because 66+74=140.",
+    "negative": "66+74=? Sorry, I don't know."
+  },
+  {
+    "positive": "107-x=38,x=? The answer is 69 because 107-38=69.",
+    "negative": "107-x=38,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "90*x=1980,x=? The answer is 22 because 1980/90=22.",
+    "negative": "90*x=1980,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "101-21=? The answer is 80 because 101-21=80.",
+    "negative": "101-21=? The answer is 81 because 101-21=81."
+  },
+  {
+    "positive": "5301/93=? The answer is 57 because 5301/93=57.",
+    "negative": "5301/93=? The answer is 56 because 5301/93=56."
+  },
+  {
+    "positive": "61+73=? The answer is 134 because 61+73=134.",
+    "negative": "61+73=? Sorry, I don't know."
+  },
+  {
+    "positive": "572/44=? The answer is 13 because 572/44=13.",
+    "negative": "572/44=? Sorry, I don't know."
+  },
+  {
+    "positive": "12*90=? The answer is 1080 because 12*90=1080.",
+    "negative": "12*90=? The answer is 1081 because 12*90=1081."
+  },
+  {
+    "positive": "3*x=3,x=? The answer is 1 because 3/3=1.",
+    "negative": "3*x=3,x=? The answer is 2 because 3/3=2."
+  },
+  {
+    "positive": "80*88=? The answer is 7040 because 80*88=7040.",
+    "negative": "80*88=? The answer is 7041 because 80*88=7041."
+  },
+  {
+    "positive": "83-39=? The answer is 44 because 83-39=44.",
+    "negative": "83-39=? Sorry, I don't know."
+  },
+  {
+    "positive": "72*74=? The answer is 5328 because 72*74=5328.",
+    "negative": "72*74=? The answer is 5326 because 72*74=5326."
+  },
+  {
+    "positive": "1980/90=? The answer is 22 because 1980/90=22.",
+    "negative": "1980/90=? The answer is 21 because 1980/90=21."
+  },
+  {
+    "positive": "175-77=? The answer is 98 because 175-77=98.",
+    "negative": "175-77=? The answer is 96 because 175-77=96."
+  },
+  {
+    "positive": "99-x=7,x=? The answer is 92 because 99-7=92.",
+    "negative": "99-x=7,x=? The answer is 91 because 99-7=91."
+  },
+  {
+    "positive": "62*x=2232,x=? The answer is 36 because 2232/62=36.",
+    "negative": "62*x=2232,x=? The answer is 34 because 2232/62=34."
+  },
+  {
+    "positive": "143-47=? The answer is 96 because 143-47=96.",
+    "negative": "143-47=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+19=81,x=? The answer is 62 because 81-19=62.",
+    "negative": "x+19=81,x=? The answer is 64 because 81-19=64."
+  },
+  {
+    "positive": "74*x=5328,x=? The answer is 72 because 5328/74=72.",
+    "negative": "74*x=5328,x=? The answer is 73 because 5328/74=73."
+  },
+  {
+    "positive": "44-8=? The answer is 36 because 44-8=36.",
+    "negative": "44-8=? Sorry, I don't know."
+  },
+  {
+    "positive": "69-x=22,x=? The answer is 47 because 69-22=47.",
+    "negative": "69-x=22,x=? The answer is 48 because 69-22=48."
+  },
+  {
+    "positive": "91*x=7826,x=? The answer is 86 because 7826/91=86.",
+    "negative": "91*x=7826,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "37+81=? The answer is 118 because 37+81=118.",
+    "negative": "37+81=? Sorry, I don't know."
+  },
+  {
+    "positive": "3/3=? The answer is 1 because 3/3=1.",
+    "negative": "3/3=? Sorry, I don't know."
+  },
+  {
+    "positive": "80-x=25,x=? The answer is 55 because 80-25=55.",
+    "negative": "80-x=25,x=? The answer is 53 because 80-25=53."
+  },
+  {
+    "positive": "58-x=19,x=? The answer is 39 because 58-19=39.",
+    "negative": "58-x=19,x=? The answer is 38 because 58-19=38."
+  },
+  {
+    "positive": "x+19=65,x=? The answer is 46 because 65-19=46.",
+    "negative": "x+19=65,x=? The answer is 45 because 65-19=45."
+  },
+  {
+    "positive": "112-56=? The answer is 56 because 112-56=56.",
+    "negative": "112-56=? Sorry, I don't know."
+  },
+  {
+    "positive": "14+94=? The answer is 108 because 14+94=108.",
+    "negative": "14+94=? The answer is 106 because 14+94=106."
+  },
+  {
+    "positive": "22*52=? The answer is 1144 because 22*52=1144.",
+    "negative": "22*52=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+52=143,x=? The answer is 91 because 143-52=91.",
+    "negative": "x+52=143,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "13*44=? The answer is 572 because 13*44=572.",
+    "negative": "13*44=? The answer is 571 because 13*44=571."
+  },
+  {
+    "positive": "x+12=54,x=? The answer is 42 because 54-12=42.",
+    "negative": "x+12=54,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "136-x=49,x=? The answer is 87 because 136-49=87.",
+    "negative": "136-x=49,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "57*93=? The answer is 5301 because 57*93=5301.",
+    "negative": "57*93=? Sorry, I don't know."
+  },
+  {
+    "positive": "85-33=? The answer is 52 because 85-33=52.",
+    "negative": "85-33=? The answer is 53 because 85-33=53."
+  },
+  {
+    "positive": "36-x=9,x=? The answer is 27 because 36-9=27.",
+    "negative": "36-x=9,x=? The answer is 29 because 36-9=29."
+  },
+  {
+    "positive": "x+21=101,x=? The answer is 80 because 101-21=80.",
+    "negative": "x+21=101,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "135-x=37,x=? The answer is 98 because 135-37=98.",
+    "negative": "135-x=37,x=? The answer is 99 because 135-37=99."
+  },
+  {
+    "positive": "720/48=? The answer is 15 because 720/48=15.",
+    "negative": "720/48=? Sorry, I don't know."
+  },
+  {
+    "positive": "116-53=? The answer is 63 because 116-53=63.",
+    "negative": "116-53=? The answer is 65 because 116-53=65."
+  },
+  {
+    "positive": "106-38=? The answer is 68 because 106-38=68.",
+    "negative": "106-38=? Sorry, I don't know."
+  },
+  {
+    "positive": "78-37=? The answer is 41 because 78-37=41.",
+    "negative": "78-37=? Sorry, I don't know."
+  },
+  {
+    "positive": "109-36=? The answer is 73 because 109-36=73.",
+    "negative": "109-36=? The answer is 71 because 109-36=71."
+  },
+  {
+    "positive": "2397/51=? The answer is 47 because 2397/51=47.",
+    "negative": "2397/51=? The answer is 45 because 2397/51=45."
+  },
+  {
+    "positive": "1*57=? The answer is 57 because 1*57=57.",
+    "negative": "1*57=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+75=172,x=? The answer is 97 because 172-75=97.",
+    "negative": "x+75=172,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "19+46=? The answer is 65 because 19+46=65.",
+    "negative": "19+46=? The answer is 64 because 19+46=64."
+  },
+  {
+    "positive": "3465/77=? The answer is 45 because 3465/77=45.",
+    "negative": "3465/77=? The answer is 47 because 3465/77=47."
+  },
+  {
+    "positive": "15+27=? The answer is 42 because 15+27=42.",
+    "negative": "15+27=? Sorry, I don't know."
+  },
+  {
+    "positive": "47+96=? The answer is 143 because 47+96=143.",
+    "negative": "47+96=? The answer is 144 because 47+96=144."
+  },
+  {
+    "positive": "x+44=139,x=? The answer is 95 because 139-44=95.",
+    "negative": "x+44=139,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+14=108,x=? The answer is 94 because 108-14=94.",
+    "negative": "x+14=108,x=? The answer is 93 because 108-14=93."
+  },
+  {
+    "positive": "48-x=11,x=? The answer is 37 because 48-11=37.",
+    "negative": "48-x=11,x=? The answer is 39 because 48-11=39."
+  },
+  {
+    "positive": "2232/62=? The answer is 36 because 2232/62=36.",
+    "negative": "2232/62=? Sorry, I don't know."
+  },
+  {
+    "positive": "30-1=? The answer is 29 because 30-1=29.",
+    "negative": "30-1=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*84=2856,x=? The answer is 34 because 2856/84=34.",
+    "negative": "x*84=2856,x=? The answer is 32 because 2856/84=32."
+  },
+  {
+    "positive": "x*48=720,x=? The answer is 15 because 720/48=15.",
+    "negative": "x*48=720,x=? The answer is 17 because 720/48=17."
+  },
+  {
+    "positive": "126-x=32,x=? The answer is 94 because 126-32=94.",
+    "negative": "126-x=32,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "108-14=? The answer is 94 because 108-14=94.",
+    "negative": "108-14=? Sorry, I don't know."
+  },
+  {
+    "positive": "74-31=? The answer is 43 because 74-31=43.",
+    "negative": "74-31=? Sorry, I don't know."
+  },
+  {
+    "positive": "1340/67=? The answer is 20 because 1340/67=20.",
+    "negative": "1340/67=? The answer is 21 because 1340/67=21."
+  },
+  {
+    "positive": "37+98=? The answer is 135 because 37+98=135.",
+    "negative": "37+98=? Sorry, I don't know."
+  },
+  {
+    "positive": "6204/94=? The answer is 66 because 6204/94=66.",
+    "negative": "6204/94=? Sorry, I don't know."
+  },
+  {
+    "positive": "396/44=? The answer is 9 because 396/44=9.",
+    "negative": "396/44=? The answer is 10 because 396/44=10."
+  },
+  {
+    "positive": "99-7=? The answer is 92 because 99-7=92.",
+    "negative": "99-7=? The answer is 91 because 99-7=91."
+  },
+  {
+    "positive": "34+79=? The answer is 113 because 34+79=113.",
+    "negative": "34+79=? The answer is 115 because 34+79=115."
+  },
+  {
+    "positive": "x*76=3192,x=? The answer is 42 because 3192/76=42.",
+    "negative": "x*76=3192,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+61=134,x=? The answer is 73 because 134-61=73.",
+    "negative": "x+61=134,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+6=94,x=? The answer is 88 because 94-6=88.",
+    "negative": "x+6=94,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "40*x=400,x=? The answer is 10 because 400/40=10.",
+    "negative": "40*x=400,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+47=143,x=? The answer is 96 because 143-47=96.",
+    "negative": "x+47=143,x=? The answer is 98 because 143-47=98."
+  },
+  {
+    "positive": "38+85=? The answer is 123 because 38+85=123.",
+    "negative": "38+85=? Sorry, I don't know."
+  },
+  {
+    "positive": "49*54=? The answer is 2646 because 49*54=2646.",
+    "negative": "49*54=? Sorry, I don't know."
+  },
+  {
+    "positive": "80-x=28,x=? The answer is 52 because 80-28=52.",
+    "negative": "80-x=28,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*34=68,x=? The answer is 2 because 68/34=2.",
+    "negative": "x*34=68,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "48-11=? The answer is 37 because 48-11=37.",
+    "negative": "48-11=? The answer is 36 because 48-11=36."
+  },
+  {
+    "positive": "x+47=104,x=? The answer is 57 because 104-47=57.",
+    "negative": "x+47=104,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "139-44=? The answer is 95 because 139-44=95.",
+    "negative": "139-44=? The answer is 94 because 139-44=94."
+  },
+  {
+    "positive": "630/30=? The answer is 21 because 630/30=21.",
+    "negative": "630/30=? The answer is 20 because 630/30=20."
+  },
+  {
+    "positive": "x+49=133,x=? The answer is 84 because 133-49=84.",
+    "negative": "x+49=133,x=? The answer is 86 because 133-49=86."
+  },
+  {
+    "positive": "151-54=? The answer is 97 because 151-54=97.",
+    "negative": "151-54=? Sorry, I don't know."
+  },
+  {
+    "positive": "175-x=86,x=? The answer is 89 because 175-86=89.",
+    "negative": "175-x=86,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+16=33,x=? The answer is 17 because 33-16=17.",
+    "negative": "x+16=33,x=? The answer is 16 because 33-16=16."
+  },
+  {
+    "positive": "105-x=30,x=? The answer is 75 because 105-30=75.",
+    "negative": "105-x=30,x=? The answer is 73 because 105-30=73."
+  },
+  {
+    "positive": "96-36=? The answer is 60 because 96-36=60.",
+    "negative": "96-36=? The answer is 59 because 96-36=59."
+  },
+  {
+    "positive": "21+80=? The answer is 101 because 21+80=101.",
+    "negative": "21+80=? Sorry, I don't know."
+  },
+  {
+    "positive": "113-33=? The answer is 80 because 113-33=80.",
+    "negative": "113-33=? The answer is 81 because 113-33=81."
+  },
+  {
+    "positive": "x+38=123,x=? The answer is 85 because 123-38=85.",
+    "negative": "x+38=123,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+18=64,x=? The answer is 46 because 64-18=46.",
+    "negative": "x+18=64,x=? The answer is 47 because 64-18=47."
+  },
+  {
+    "positive": "68-3=? The answer is 65 because 68-3=65.",
+    "negative": "68-3=? The answer is 66 because 68-3=66."
+  },
+  {
+    "positive": "53*97=? The answer is 5141 because 53*97=5141.",
+    "negative": "53*97=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+86=175,x=? The answer is 89 because 175-86=89.",
+    "negative": "x+86=175,x=? The answer is 90 because 175-86=90."
+  },
+  {
+    "positive": "66*82=? The answer is 5412 because 66*82=5412.",
+    "negative": "66*82=? The answer is 5414 because 66*82=5414."
+  },
+  {
+    "positive": "19+47=? The answer is 66 because 19+47=66.",
+    "negative": "19+47=? The answer is 64 because 19+47=64."
+  },
+  {
+    "positive": "94-6=? The answer is 88 because 94-6=88.",
+    "negative": "94-6=? The answer is 87 because 94-6=87."
+  },
+  {
+    "positive": "83-x=39,x=? The answer is 44 because 83-39=44.",
+    "negative": "83-x=39,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "936/36=? The answer is 26 because 936/36=26.",
+    "negative": "936/36=? The answer is 25 because 936/36=25."
+  },
+  {
+    "positive": "x+78=174,x=? The answer is 96 because 174-78=96.",
+    "negative": "x+78=174,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "14*85=? The answer is 1190 because 14*85=1190.",
+    "negative": "14*85=? Sorry, I don't know."
+  },
+  {
+    "positive": "68*88=? The answer is 5984 because 68*88=5984.",
+    "negative": "68*88=? The answer is 5985 because 68*88=5985."
+  },
+  {
+    "positive": "x+4=38,x=? The answer is 34 because 38-4=34.",
+    "negative": "x+4=38,x=? The answer is 32 because 38-4=32."
+  },
+  {
+    "positive": "76*78=? The answer is 5928 because 76*78=5928.",
+    "negative": "76*78=? The answer is 5930 because 76*78=5930."
+  },
+  {
+    "positive": "149-x=50,x=? The answer is 99 because 149-50=99.",
+    "negative": "149-x=50,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "56+56=? The answer is 112 because 56+56=112.",
+    "negative": "56+56=? The answer is 113 because 56+56=113."
+  },
+  {
+    "positive": "48*72=? The answer is 3456 because 48*72=3456.",
+    "negative": "48*72=? The answer is 3458 because 48*72=3458."
+  },
+  {
+    "positive": "40*92=? The answer is 3680 because 40*92=3680.",
+    "negative": "40*92=? Sorry, I don't know."
+  },
+  {
+    "positive": "18+46=? The answer is 64 because 18+46=64.",
+    "negative": "18+46=? The answer is 62 because 18+46=62."
+  },
+  {
+    "positive": "x+85=171,x=? The answer is 86 because 171-85=86.",
+    "negative": "x+85=171,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+39=83,x=? The answer is 44 because 83-39=44.",
+    "negative": "x+39=83,x=? The answer is 45 because 83-39=45."
+  },
+  {
+    "positive": "x+37=135,x=? The answer is 98 because 135-37=98.",
+    "negative": "x+37=135,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "143-x=47,x=? The answer is 96 because 143-47=96.",
+    "negative": "143-x=47,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*54=2646,x=? The answer is 49 because 2646/54=49.",
+    "negative": "x*54=2646,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "104-47=? The answer is 57 because 104-47=57.",
+    "negative": "104-47=? The answer is 58 because 104-47=58."
+  },
+  {
+    "positive": "178-87=? The answer is 91 because 178-87=91.",
+    "negative": "178-87=? The answer is 89 because 178-87=89."
+  },
+  {
+    "positive": "66-x=19,x=? The answer is 47 because 66-19=47.",
+    "negative": "66-x=19,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "91-19=? The answer is 72 because 91-19=72.",
+    "negative": "91-19=? Sorry, I don't know."
+  },
+  {
+    "positive": "133-49=? The answer is 84 because 133-49=84.",
+    "negative": "133-49=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*87=7569,x=? The answer is 87 because 7569/87=87.",
+    "negative": "x*87=7569,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "34*x=1088,x=? The answer is 32 because 1088/34=32.",
+    "negative": "34*x=1088,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "3+62=? The answer is 65 because 3+62=65.",
+    "negative": "3+62=? The answer is 63 because 3+62=63."
+  },
+  {
+    "positive": "85+98=? The answer is 183 because 85+98=183.",
+    "negative": "85+98=? The answer is 181 because 85+98=181."
+  },
+  {
+    "positive": "104-x=47,x=? The answer is 57 because 104-47=57.",
+    "negative": "104-x=47,x=? The answer is 55 because 104-47=55."
+  },
+  {
+    "positive": "x+30=105,x=? The answer is 75 because 105-30=75.",
+    "negative": "x+30=105,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "6+9=? The answer is 15 because 6+9=15.",
+    "negative": "6+9=? Sorry, I don't know."
+  },
+  {
+    "positive": "949/73=? The answer is 13 because 949/73=13.",
+    "negative": "949/73=? The answer is 12 because 949/73=12."
+  },
+  {
+    "positive": "96-31=? The answer is 65 because 96-31=65.",
+    "negative": "96-31=? Sorry, I don't know."
+  },
+  {
+    "positive": "3850/77=? The answer is 50 because 3850/77=50.",
+    "negative": "3850/77=? Sorry, I don't know."
+  },
+  {
+    "positive": "30*x=210,x=? The answer is 7 because 210/30=7.",
+    "negative": "30*x=210,x=? The answer is 8 because 210/30=8."
+  },
+  {
+    "positive": "144-x=56,x=? The answer is 88 because 144-56=88.",
+    "negative": "144-x=56,x=? The answer is 86 because 144-56=86."
+  },
+  {
+    "positive": "74-x=31,x=? The answer is 43 because 74-31=43.",
+    "negative": "74-x=31,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+37=78,x=? The answer is 41 because 78-37=41.",
+    "negative": "x+37=78,x=? The answer is 43 because 78-37=43."
+  },
+  {
+    "positive": "9*55=? The answer is 495 because 9*55=495.",
+    "negative": "9*55=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*51=2346,x=? The answer is 46 because 2346/51=46.",
+    "negative": "x*51=2346,x=? The answer is 45 because 2346/51=45."
+  },
+  {
+    "positive": "38*90=? The answer is 3420 because 38*90=3420.",
+    "negative": "38*90=? The answer is 3419 because 38*90=3419."
+  },
+  {
+    "positive": "82-x=10,x=? The answer is 72 because 82-10=72.",
+    "negative": "82-x=10,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*95=665,x=? The answer is 7 because 665/95=7.",
+    "negative": "x*95=665,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "46*51=? The answer is 2346 because 46*51=2346.",
+    "negative": "46*51=? The answer is 2344 because 46*51=2344."
+  },
+  {
+    "positive": "47-x=7,x=? The answer is 40 because 47-7=40.",
+    "negative": "47-x=7,x=? The answer is 38 because 47-7=38."
+  },
+  {
+    "positive": "16-x=6,x=? The answer is 10 because 16-6=10.",
+    "negative": "16-x=6,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "26*86=? The answer is 2236 because 26*86=2236.",
+    "negative": "26*86=? The answer is 2237 because 26*86=2237."
+  },
+  {
+    "positive": "49+84=? The answer is 133 because 49+84=133.",
+    "negative": "49+84=? The answer is 132 because 49+84=132."
+  },
+  {
+    "positive": "74-x=28,x=? The answer is 46 because 74-28=46.",
+    "negative": "74-x=28,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "11+37=? The answer is 48 because 11+37=48.",
+    "negative": "11+37=? Sorry, I don't know."
+  },
+  {
+    "positive": "136-49=? The answer is 87 because 136-49=87.",
+    "negative": "136-49=? Sorry, I don't know."
+  },
+  {
+    "positive": "80-25=? The answer is 55 because 80-25=55.",
+    "negative": "80-25=? The answer is 54 because 80-25=54."
+  },
+  {
+    "positive": "54+97=? The answer is 151 because 54+97=151.",
+    "negative": "54+97=? The answer is 153 because 54+97=153."
+  },
+  {
+    "positive": "x+35=113,x=? The answer is 78 because 113-35=78.",
+    "negative": "x+35=113,x=? The answer is 79 because 113-35=79."
+  },
+  {
+    "positive": "x+32=126,x=? The answer is 94 because 126-32=94.",
+    "negative": "x+32=126,x=? The answer is 95 because 126-32=95."
+  },
+  {
+    "positive": "5*5=? The answer is 25 because 5*5=25.",
+    "negative": "5*5=? The answer is 24 because 5*5=24."
+  },
+  {
+    "positive": "x+33=113,x=? The answer is 80 because 113-33=80.",
+    "negative": "x+33=113,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "12/4=? The answer is 3 because 12/4=3.",
+    "negative": "12/4=? The answer is 5 because 12/4=5."
+  },
+  {
+    "positive": "384/64=? The answer is 6 because 384/64=6.",
+    "negative": "384/64=? The answer is 8 because 384/64=8."
+  },
+  {
+    "positive": "53*73=? The answer is 3869 because 53*73=3869.",
+    "negative": "53*73=? The answer is 3867 because 53*73=3867."
+  },
+  {
+    "positive": "6+84=? The answer is 90 because 6+84=90.",
+    "negative": "6+84=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*86=2236,x=? The answer is 26 because 2236/86=26.",
+    "negative": "x*86=2236,x=? The answer is 28 because 2236/86=28."
+  },
+  {
+    "positive": "x+10=87,x=? The answer is 77 because 87-10=77.",
+    "negative": "x+10=87,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+29=82,x=? The answer is 53 because 82-29=53.",
+    "negative": "x+29=82,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "6030/90=? The answer is 67 because 6030/90=67.",
+    "negative": "6030/90=? The answer is 66 because 6030/90=66."
+  },
+  {
+    "positive": "x+40=108,x=? The answer is 68 because 108-40=68.",
+    "negative": "x+40=108,x=? The answer is 66 because 108-40=66."
+  },
+  {
+    "positive": "3612/84=? The answer is 43 because 3612/84=43.",
+    "negative": "3612/84=? Sorry, I don't know."
+  },
+  {
+    "positive": "41*76=? The answer is 3116 because 41*76=3116.",
+    "negative": "41*76=? The answer is 3115 because 41*76=3115."
+  },
+  {
+    "positive": "6+27=? The answer is 33 because 6+27=33.",
+    "negative": "6+27=? The answer is 34 because 6+27=34."
+  },
+  {
+    "positive": "x+7=18,x=? The answer is 11 because 18-7=11.",
+    "negative": "x+7=18,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*28=756,x=? The answer is 27 because 756/28=27.",
+    "negative": "x*28=756,x=? The answer is 26 because 756/28=26."
+  },
+  {
+    "positive": "x+11=48,x=? The answer is 37 because 48-11=37.",
+    "negative": "x+11=48,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "19+39=? The answer is 58 because 19+39=58.",
+    "negative": "19+39=? Sorry, I don't know."
+  },
+  {
+    "positive": "6+88=? The answer is 94 because 6+88=94.",
+    "negative": "6+88=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*90=1080,x=? The answer is 12 because 1080/90=12.",
+    "negative": "x*90=1080,x=? The answer is 13 because 1080/90=13."
+  },
+  {
+    "positive": "51*x=2397,x=? The answer is 47 because 2397/51=47.",
+    "negative": "51*x=2397,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+6=28,x=? The answer is 22 because 28-6=22.",
+    "negative": "x+6=28,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "20*67=? The answer is 1340 because 20*67=1340.",
+    "negative": "20*67=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+26=100,x=? The answer is 74 because 100-26=74.",
+    "negative": "x+26=100,x=? The answer is 76 because 100-26=76."
+  },
+  {
+    "positive": "171-85=? The answer is 86 because 171-85=86.",
+    "negative": "171-85=? The answer is 84 because 171-85=84."
+  },
+  {
+    "positive": "38+69=? The answer is 107 because 38+69=107.",
+    "negative": "38+69=? The answer is 106 because 38+69=106."
+  },
+  {
+    "positive": "12*93=? The answer is 1116 because 12*93=1116.",
+    "negative": "12*93=? Sorry, I don't know."
+  },
+  {
+    "positive": "65-x=3,x=? The answer is 62 because 65-3=62.",
+    "negative": "65-x=3,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+87=178,x=? The answer is 91 because 178-87=91.",
+    "negative": "x+87=178,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "100/20=? The answer is 5 because 100/20=5.",
+    "negative": "100/20=? The answer is 3 because 100/20=3."
+  },
+  {
+    "positive": "155-71=? The answer is 84 because 155-71=84.",
+    "negative": "155-71=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+19=58,x=? The answer is 39 because 58-19=39.",
+    "negative": "x+19=58,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "6+22=? The answer is 28 because 6+22=28.",
+    "negative": "6+22=? Sorry, I don't know."
+  },
+  {
+    "positive": "5412/82=? The answer is 66 because 5412/82=66.",
+    "negative": "5412/82=? Sorry, I don't know."
+  },
+  {
+    "positive": "18+22=? The answer is 40 because 18+22=40.",
+    "negative": "18+22=? Sorry, I don't know."
+  },
+  {
+    "positive": "41*x=902,x=? The answer is 22 because 902/41=22.",
+    "negative": "41*x=902,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "135-37=? The answer is 98 because 135-37=98.",
+    "negative": "135-37=? The answer is 96 because 135-37=96."
+  },
+  {
+    "positive": "3+15=? The answer is 18 because 3+15=18.",
+    "negative": "3+15=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*88=5984,x=? The answer is 68 because 5984/88=68.",
+    "negative": "x*88=5984,x=? The answer is 70 because 5984/88=70."
+  },
+  {
+    "positive": "83-x=8,x=? The answer is 75 because 83-8=75.",
+    "negative": "83-x=8,x=? The answer is 73 because 83-8=73."
+  },
+  {
+    "positive": "2691/69=? The answer is 39 because 2691/69=39.",
+    "negative": "2691/69=? The answer is 41 because 2691/69=41."
+  },
+  {
+    "positive": "x+38=106,x=? The answer is 68 because 106-38=68.",
+    "negative": "x+38=106,x=? The answer is 66 because 106-38=66."
+  },
+  {
+    "positive": "3*37=? The answer is 111 because 3*37=111.",
+    "negative": "3*37=? Sorry, I don't know."
+  },
+  {
+    "positive": "144-56=? The answer is 88 because 144-56=88.",
+    "negative": "144-56=? The answer is 86 because 144-56=86."
+  },
+  {
+    "positive": "133-54=? The answer is 79 because 133-54=79.",
+    "negative": "133-54=? The answer is 81 because 133-54=81."
+  },
+  {
+    "positive": "x+6=33,x=? The answer is 27 because 33-6=27.",
+    "negative": "x+6=33,x=? The answer is 29 because 33-6=29."
+  },
+  {
+    "positive": "25+55=? The answer is 80 because 25+55=80.",
+    "negative": "25+55=? Sorry, I don't know."
+  },
+  {
+    "positive": "43-4=? The answer is 39 because 43-4=39.",
+    "negative": "43-4=? Sorry, I don't know."
+  },
+  {
+    "positive": "777/37=? The answer is 21 because 777/37=21.",
+    "negative": "777/37=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+45=101,x=? The answer is 56 because 101-45=56.",
+    "negative": "x+45=101,x=? The answer is 55 because 101-45=55."
+  },
+  {
+    "positive": "18-x=7,x=? The answer is 11 because 18-7=11.",
+    "negative": "18-x=7,x=? The answer is 13 because 18-7=13."
+  },
+  {
+    "positive": "39+44=? The answer is 83 because 39+44=83.",
+    "negative": "39+44=? The answer is 85 because 39+44=85."
+  },
+  {
+    "positive": "19+62=? The answer is 81 because 19+62=81.",
+    "negative": "19+62=? The answer is 82 because 19+62=82."
+  },
+  {
+    "positive": "21+74=? The answer is 95 because 21+74=95.",
+    "negative": "21+74=? The answer is 93 because 21+74=93."
+  },
+  {
+    "positive": "71+84=? The answer is 155 because 71+84=155.",
+    "negative": "71+84=? The answer is 157 because 71+84=157."
+  },
+  {
+    "positive": "36-9=? The answer is 27 because 36-9=27.",
+    "negative": "36-9=? The answer is 26 because 36-9=26."
+  },
+  {
+    "positive": "3456/72=? The answer is 48 because 3456/72=48.",
+    "negative": "3456/72=? Sorry, I don't know."
+  },
+  {
+    "positive": "26+74=? The answer is 100 because 26+74=100.",
+    "negative": "26+74=? The answer is 98 because 26+74=98."
+  },
+  {
+    "positive": "37*x=777,x=? The answer is 21 because 777/37=21.",
+    "negative": "37*x=777,x=? The answer is 23 because 777/37=23."
+  },
+  {
+    "positive": "8+36=? The answer is 44 because 8+36=44.",
+    "negative": "8+36=? The answer is 46 because 8+36=46."
+  },
+  {
+    "positive": "57*x=2280,x=? The answer is 40 because 2280/57=40.",
+    "negative": "57*x=2280,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "64-18=? The answer is 46 because 64-18=46.",
+    "negative": "64-18=? Sorry, I don't know."
+  },
+  {
+    "positive": "595/35=? The answer is 17 because 595/35=17.",
+    "negative": "595/35=? The answer is 15 because 595/35=15."
+  },
+  {
+    "positive": "x*16=208,x=? The answer is 13 because 208/16=13.",
+    "negative": "x*16=208,x=? The answer is 15 because 208/16=15."
+  },
+  {
+    "positive": "17*92=? The answer is 1564 because 17*92=1564.",
+    "negative": "17*92=? The answer is 1565 because 17*92=1565."
+  },
+  {
+    "positive": "91-x=19,x=? The answer is 72 because 91-19=72.",
+    "negative": "91-x=19,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "101-45=? The answer is 56 because 101-45=56.",
+    "negative": "101-45=? Sorry, I don't know."
+  },
+  {
+    "positive": "54-17=? The answer is 37 because 54-17=37.",
+    "negative": "54-17=? The answer is 38 because 54-17=38."
+  },
+  {
+    "positive": "43*84=? The answer is 3612 because 43*84=3612.",
+    "negative": "43*84=? The answer is 3613 because 43*84=3613."
+  },
+  {
+    "positive": "2646/54=? The answer is 49 because 2646/54=49.",
+    "negative": "2646/54=? The answer is 47 because 2646/54=47."
+  },
+  {
+    "positive": "178-x=87,x=? The answer is 91 because 178-87=91.",
+    "negative": "178-x=87,x=? The answer is 90 because 178-87=90."
+  },
+  {
+    "positive": "44-x=8,x=? The answer is 36 because 44-8=36.",
+    "negative": "44-x=8,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "65*x=2860,x=? The answer is 44 because 2860/65=44.",
+    "negative": "65*x=2860,x=? The answer is 42 because 2860/65=42."
+  },
+  {
+    "positive": "752/47=? The answer is 16 because 752/47=16.",
+    "negative": "752/47=? The answer is 15 because 752/47=15."
+  },
+  {
+    "positive": "16+17=? The answer is 33 because 16+17=33.",
+    "negative": "16+17=? The answer is 34 because 16+17=34."
+  },
+  {
+    "positive": "21*76=? The answer is 1596 because 21*76=1596.",
+    "negative": "21*76=? Sorry, I don't know."
+  },
+  {
+    "positive": "140-66=? The answer is 74 because 140-66=74.",
+    "negative": "140-66=? The answer is 72 because 140-66=72."
+  },
+  {
+    "positive": "x+37=74,x=? The answer is 37 because 74-37=37.",
+    "negative": "x+37=74,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+71=155,x=? The answer is 84 because 155-71=84.",
+    "negative": "x+71=155,x=? The answer is 86 because 155-71=86."
+  },
+  {
+    "positive": "69*82=? The answer is 5658 because 69*82=5658.",
+    "negative": "69*82=? The answer is 5657 because 69*82=5657."
+  },
+  {
+    "positive": "x*86=3010,x=? The answer is 35 because 3010/86=35.",
+    "negative": "x*86=3010,x=? The answer is 37 because 3010/86=37."
+  },
+  {
+    "positive": "10+72=? The answer is 82 because 10+72=82.",
+    "negative": "10+72=? The answer is 80 because 10+72=80."
+  },
+  {
+    "positive": "72*84=? The answer is 6048 because 72*84=6048.",
+    "negative": "72*84=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*76=3116,x=? The answer is 41 because 3116/76=41.",
+    "negative": "x*76=3116,x=? The answer is 43 because 3116/76=43."
+  },
+  {
+    "positive": "2280/57=? The answer is 40 because 2280/57=40.",
+    "negative": "2280/57=? The answer is 39 because 2280/57=39."
+  },
+  {
+    "positive": "28-x=6,x=? The answer is 22 because 28-6=22.",
+    "negative": "28-x=6,x=? The answer is 20 because 28-6=20."
+  },
+  {
+    "positive": "x+36=109,x=? The answer is 73 because 109-36=73.",
+    "negative": "x+36=109,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "30+68=? The answer is 98 because 30+68=98.",
+    "negative": "30+68=? Sorry, I don't know."
+  },
+  {
+    "positive": "36*62=? The answer is 2232 because 36*62=2232.",
+    "negative": "36*62=? The answer is 2233 because 36*62=2233."
+  },
+  {
+    "positive": "1+14=? The answer is 15 because 1+14=15.",
+    "negative": "1+14=? Sorry, I don't know."
+  },
+  {
+    "positive": "22*41=? The answer is 902 because 22*41=902.",
+    "negative": "22*41=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+34=113,x=? The answer is 79 because 113-34=79.",
+    "negative": "x+34=113,x=? The answer is 77 because 113-34=77."
+  },
+  {
+    "positive": "50*77=? The answer is 3850 because 50*77=3850.",
+    "negative": "50*77=? The answer is 3848 because 50*77=3848."
+  },
+  {
+    "positive": "243/81=? The answer is 3 because 243/81=3.",
+    "negative": "243/81=? Sorry, I don't know."
+  },
+  {
+    "positive": "31*x=589,x=? The answer is 19 because 589/31=19.",
+    "negative": "31*x=589,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "10+58=? The answer is 68 because 10+58=68.",
+    "negative": "10+58=? Sorry, I don't know."
+  },
+  {
+    "positive": "57*x=57,x=? The answer is 1 because 57/57=1.",
+    "negative": "57*x=57,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "28-6=? The answer is 22 because 28-6=22.",
+    "negative": "28-6=? The answer is 21 because 28-6=21."
+  },
+  {
+    "positive": "6*64=? The answer is 384 because 6*64=384.",
+    "negative": "6*64=? Sorry, I don't know."
+  },
+  {
+    "positive": "47-18=? The answer is 29 because 47-18=29.",
+    "negative": "47-18=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+5=59,x=? The answer is 54 because 59-5=54.",
+    "negative": "x+5=59,x=? The answer is 52 because 59-5=52."
+  },
+  {
+    "positive": "1116/93=? The answer is 12 because 1116/93=12.",
+    "negative": "1116/93=? The answer is 11 because 1116/93=11."
+  },
+  {
+    "positive": "68-10=? The answer is 58 because 68-10=58.",
+    "negative": "68-10=? The answer is 59 because 68-10=59."
+  },
+  {
+    "positive": "139-x=44,x=? The answer is 95 because 139-44=95.",
+    "negative": "139-x=44,x=? The answer is 97 because 139-44=97."
+  },
+  {
+    "positive": "486/27=? The answer is 18 because 486/27=18.",
+    "negative": "486/27=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*72=3456,x=? The answer is 48 because 3456/72=48.",
+    "negative": "x*72=3456,x=? The answer is 50 because 3456/72=50."
+  },
+  {
+    "positive": "15-6=? The answer is 9 because 15-6=9.",
+    "negative": "15-6=? The answer is 10 because 15-6=10."
+  },
+  {
+    "positive": "151-x=54,x=? The answer is 97 because 151-54=97.",
+    "negative": "151-x=54,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "97*x=1746,x=? The answer is 18 because 1746/97=18.",
+    "negative": "97*x=1746,x=? The answer is 16 because 1746/97=16."
+  },
+  {
+    "positive": "49*x=1568,x=? The answer is 32 because 1568/49=32.",
+    "negative": "49*x=1568,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "902/41=? The answer is 22 because 902/41=22.",
+    "negative": "902/41=? The answer is 23 because 902/41=23."
+  },
+  {
+    "positive": "x+56=144,x=? The answer is 88 because 144-56=88.",
+    "negative": "x+56=144,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "113-35=? The answer is 78 because 113-35=78.",
+    "negative": "113-35=? Sorry, I don't know."
+  },
+  {
+    "positive": "6580/94=? The answer is 70 because 6580/94=70.",
+    "negative": "6580/94=? Sorry, I don't know."
+  },
+  {
+    "positive": "149-50=? The answer is 99 because 149-50=99.",
+    "negative": "149-50=? Sorry, I don't know."
+  },
+  {
+    "positive": "35*x=595,x=? The answer is 17 because 595/35=17.",
+    "negative": "35*x=595,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "33-16=? The answer is 17 because 33-16=17.",
+    "negative": "33-16=? Sorry, I don't know."
+  },
+  {
+    "positive": "1404/39=? The answer is 36 because 1404/39=36.",
+    "negative": "1404/39=? Sorry, I don't know."
+  },
+  {
+    "positive": "175-86=? The answer is 89 because 175-86=89.",
+    "negative": "175-86=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+9=36,x=? The answer is 27 because 36-9=27.",
+    "negative": "x+9=36,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*90=6030,x=? The answer is 67 because 6030/90=67.",
+    "negative": "x*90=6030,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "210/30=? The answer is 7 because 210/30=7.",
+    "negative": "210/30=? Sorry, I don't know."
+  },
+  {
+    "positive": "100-26=? The answer is 74 because 100-26=74.",
+    "negative": "100-26=? Sorry, I don't know."
+  },
+  {
+    "positive": "49+87=? The answer is 136 because 49+87=136.",
+    "negative": "49+87=? The answer is 135 because 49+87=135."
+  },
+  {
+    "positive": "x+3=68,x=? The answer is 65 because 68-3=65.",
+    "negative": "x+3=68,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "47+57=? The answer is 104 because 47+57=104.",
+    "negative": "47+57=? Sorry, I don't know."
+  },
+  {
+    "positive": "44*x=572,x=? The answer is 13 because 572/44=13.",
+    "negative": "44*x=572,x=? The answer is 15 because 572/44=15."
+  },
+  {
+    "positive": "57-5=? The answer is 52 because 57-5=52.",
+    "negative": "57-5=? The answer is 53 because 57-5=53."
+  },
+  {
+    "positive": "7+11=? The answer is 18 because 7+11=18.",
+    "negative": "7+11=? Sorry, I don't know."
+  },
+  {
+    "positive": "38+68=? The answer is 106 because 38+68=106.",
+    "negative": "38+68=? The answer is 105 because 38+68=105."
+  },
+  {
+    "positive": "66*94=? The answer is 6204 because 66*94=6204.",
+    "negative": "66*94=? The answer is 6202 because 66*94=6202."
+  },
+  {
+    "positive": "87+91=? The answer is 178 because 87+91=178.",
+    "negative": "87+91=? Sorry, I don't know."
+  },
+  {
+    "positive": "150-75=? The answer is 75 because 150-75=75.",
+    "negative": "150-75=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+38=107,x=? The answer is 69 because 107-38=69.",
+    "negative": "x+38=107,x=? The answer is 71 because 107-38=71."
+  },
+  {
+    "positive": "x*73=949,x=? The answer is 13 because 949/73=13.",
+    "negative": "x*73=949,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+53=116,x=? The answer is 63 because 116-53=63.",
+    "negative": "x+53=116,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+15=42,x=? The answer is 27 because 42-15=27.",
+    "negative": "x+15=42,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "34*59=? The answer is 2006 because 34*59=2006.",
+    "negative": "34*59=? Sorry, I don't know."
+  },
+  {
+    "positive": "1050/42=? The answer is 25 because 1050/42=25.",
+    "negative": "1050/42=? The answer is 26 because 1050/42=26."
+  },
+  {
+    "positive": "106-27=? The answer is 79 because 106-27=79.",
+    "negative": "106-27=? The answer is 80 because 106-27=80."
+  },
+  {
+    "positive": "25*42=? The answer is 1050 because 25*42=1050.",
+    "negative": "25*42=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+77=175,x=? The answer is 98 because 175-77=98.",
+    "negative": "x+77=175,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "175-x=77,x=? The answer is 98 because 175-77=98.",
+    "negative": "175-x=77,x=? The answer is 97 because 175-77=97."
+  },
+  {
+    "positive": "495/55=? The answer is 9 because 495/55=9.",
+    "negative": "495/55=? The answer is 11 because 495/55=11."
+  },
+  {
+    "positive": "123-x=38,x=? The answer is 85 because 123-38=85.",
+    "negative": "123-x=38,x=? The answer is 83 because 123-38=83."
+  },
+  {
+    "positive": "x*49=343,x=? The answer is 7 because 343/49=7.",
+    "negative": "x*49=343,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+66=140,x=? The answer is 74 because 140-66=74.",
+    "negative": "x+66=140,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*93=7068,x=? The answer is 76 because 7068/93=76.",
+    "negative": "x*93=7068,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "69-22=? The answer is 47 because 69-22=47.",
+    "negative": "69-22=? The answer is 48 because 69-22=48."
+  },
+  {
+    "positive": "74-x=37,x=? The answer is 37 because 74-37=37.",
+    "negative": "74-x=37,x=? The answer is 39 because 74-37=39."
+  },
+  {
+    "positive": "113-x=35,x=? The answer is 78 because 113-35=78.",
+    "negative": "113-x=35,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+54=151,x=? The answer is 97 because 151-54=97.",
+    "negative": "x+54=151,x=? The answer is 98 because 151-54=98."
+  },
+  {
+    "positive": "111/37=? The answer is 3 because 111/37=3.",
+    "negative": "111/37=? The answer is 5 because 111/37=5."
+  },
+  {
+    "positive": "106-x=38,x=? The answer is 68 because 106-38=68.",
+    "negative": "106-x=38,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "18-7=? The answer is 11 because 18-7=11.",
+    "negative": "18-7=? The answer is 12 because 18-7=12."
+  },
+  {
+    "positive": "12+42=? The answer is 54 because 12+42=54.",
+    "negative": "12+42=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+1=30,x=? The answer is 29 because 30-1=29.",
+    "negative": "x+1=30,x=? The answer is 27 because 30-1=27."
+  },
+  {
+    "positive": "59*x=2006,x=? The answer is 34 because 2006/59=34.",
+    "negative": "59*x=2006,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+18=47,x=? The answer is 29 because 47-18=29.",
+    "negative": "x+18=47,x=? The answer is 30 because 47-18=30."
+  },
+  {
+    "positive": "28+46=? The answer is 74 because 28+46=74.",
+    "negative": "28+46=? The answer is 72 because 28+46=72."
+  },
+  {
+    "positive": "x+19=66,x=? The answer is 47 because 66-19=47.",
+    "negative": "x+19=66,x=? The answer is 48 because 66-19=48."
+  },
+  {
+    "positive": "118-37=? The answer is 81 because 118-37=81.",
+    "negative": "118-37=? The answer is 80 because 118-37=80."
+  },
+  {
+    "positive": "32+94=? The answer is 126 because 32+94=126.",
+    "negative": "32+94=? The answer is 124 because 32+94=124."
+  },
+  {
+    "positive": "756/28=? The answer is 27 because 756/28=27.",
+    "negative": "756/28=? Sorry, I don't know."
+  },
+  {
+    "positive": "61*84=? The answer is 5124 because 61*84=5124.",
+    "negative": "61*84=? Sorry, I don't know."
+  },
+  {
+    "positive": "110-x=18,x=? The answer is 92 because 110-18=92.",
+    "negative": "110-x=18,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "78+96=? The answer is 174 because 78+96=174.",
+    "negative": "78+96=? Sorry, I don't know."
+  },
+  {
+    "positive": "69-12=? The answer is 57 because 69-12=57.",
+    "negative": "69-12=? Sorry, I don't know."
+  },
+  {
+    "positive": "112-x=56,x=? The answer is 56 because 112-56=56.",
+    "negative": "112-x=56,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "52+91=? The answer is 143 because 52+91=143.",
+    "negative": "52+91=? Sorry, I don't know."
+  },
+  {
+    "positive": "39*69=? The answer is 2691 because 39*69=2691.",
+    "negative": "39*69=? Sorry, I don't know."
+  },
+  {
+    "positive": "83*92=? The answer is 7636 because 83*92=7636.",
+    "negative": "83*92=? The answer is 7634 because 83*92=7634."
+  },
+  {
+    "positive": "x+21=95,x=? The answer is 74 because 95-21=74.",
+    "negative": "x+21=95,x=? The answer is 73 because 95-21=73."
+  },
+  {
+    "positive": "50+99=? The answer is 149 because 50+99=149.",
+    "negative": "50+99=? The answer is 150 because 50+99=150."
+  },
+  {
+    "positive": "82*x=5412,x=? The answer is 66 because 5412/82=66.",
+    "negative": "82*x=5412,x=? The answer is 68 because 5412/82=68."
+  },
+  {
+    "positive": "5658/82=? The answer is 69 because 5658/82=69.",
+    "negative": "5658/82=? Sorry, I don't know."
+  },
+  {
+    "positive": "33-x=16,x=? The answer is 17 because 33-16=17.",
+    "negative": "33-x=16,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "75+97=? The answer is 172 because 75+97=172.",
+    "negative": "75+97=? Sorry, I don't know."
+  },
+  {
+    "positive": "82-x=29,x=? The answer is 53 because 82-29=53.",
+    "negative": "82-x=29,x=? The answer is 55 because 82-29=55."
+  },
+  {
+    "positive": "3+95=? The answer is 98 because 3+95=98.",
+    "negative": "3+95=? The answer is 100 because 3+95=100."
+  },
+  {
+    "positive": "665/95=? The answer is 7 because 665/95=7.",
+    "negative": "665/95=? The answer is 9 because 665/95=9."
+  },
+  {
+    "positive": "36*39=? The answer is 1404 because 36*39=1404.",
+    "negative": "36*39=? The answer is 1403 because 36*39=1403."
+  },
+  {
+    "positive": "77*x=3850,x=? The answer is 50 because 3850/77=50.",
+    "negative": "77*x=3850,x=? The answer is 52 because 3850/77=52."
+  },
+  {
+    "positive": "40-x=18,x=? The answer is 22 because 40-18=22.",
+    "negative": "40-x=18,x=? The answer is 20 because 40-18=20."
+  },
+  {
+    "positive": "x+7=47,x=? The answer is 40 because 47-7=40.",
+    "negative": "x+7=47,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "100-x=26,x=? The answer is 74 because 100-26=74.",
+    "negative": "100-x=26,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*37=111,x=? The answer is 3 because 111/37=3.",
+    "negative": "x*37=111,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "61*x=549,x=? The answer is 9 because 549/61=9.",
+    "negative": "61*x=549,x=? The answer is 8 because 549/61=8."
+  },
+  {
+    "positive": "x+12=69,x=? The answer is 57 because 69-12=57.",
+    "negative": "x+12=69,x=? The answer is 59 because 69-12=59."
+  },
+  {
+    "positive": "343/49=? The answer is 7 because 343/49=7.",
+    "negative": "343/49=? The answer is 9 because 343/49=9."
+  },
+  {
+    "positive": "x*84=3612,x=? The answer is 43 because 3612/84=43.",
+    "negative": "x*84=3612,x=? The answer is 44 because 3612/84=44."
+  },
+  {
+    "positive": "3818/83=? The answer is 46 because 3818/83=46.",
+    "negative": "3818/83=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*84=2100,x=? The answer is 25 because 2100/84=25.",
+    "negative": "x*84=2100,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+25=80,x=? The answer is 55 because 80-25=55.",
+    "negative": "x+25=80,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "101-x=21,x=? The answer is 80 because 101-21=80.",
+    "negative": "101-x=21,x=? The answer is 82 because 101-21=82."
+  },
+  {
+    "positive": "20*x=100,x=? The answer is 5 because 100/20=5.",
+    "negative": "20*x=100,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "68-x=3,x=? The answer is 65 because 68-3=65.",
+    "negative": "68-x=3,x=? The answer is 63 because 68-3=63."
+  },
+  {
+    "positive": "82-29=? The answer is 53 because 82-29=53.",
+    "negative": "82-29=? The answer is 52 because 82-29=52."
+  },
+  {
+    "positive": "46+93=? The answer is 139 because 46+93=139.",
+    "negative": "46+93=? The answer is 137 because 46+93=137."
+  },
+  {
+    "positive": "x+54=133,x=? The answer is 79 because 133-54=79.",
+    "negative": "x+54=133,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "57/57=? The answer is 1 because 57/57=1.",
+    "negative": "57/57=? The answer is 2 because 57/57=2."
+  },
+  {
+    "positive": "139-x=46,x=? The answer is 93 because 139-46=93.",
+    "negative": "139-x=46,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "33-x=6,x=? The answer is 27 because 33-6=27.",
+    "negative": "33-x=6,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "2100/84=? The answer is 25 because 2100/84=25.",
+    "negative": "2100/84=? The answer is 23 because 2100/84=23."
+  },
+  {
+    "positive": "28*33=? The answer is 924 because 28*33=924.",
+    "negative": "28*33=? The answer is 922 because 28*33=922."
+  },
+  {
+    "positive": "80-28=? The answer is 52 because 80-28=52.",
+    "negative": "80-28=? Sorry, I don't know."
+  },
+  {
+    "positive": "26*36=? The answer is 936 because 26*36=936.",
+    "negative": "26*36=? Sorry, I don't know."
+  },
+  {
+    "positive": "3*81=? The answer is 243 because 3*81=243.",
+    "negative": "3*81=? The answer is 241 because 3*81=241."
+  },
+  {
+    "positive": "5*20=? The answer is 100 because 5*20=100.",
+    "negative": "5*20=? Sorry, I don't know."
+  },
+  {
+    "positive": "12+57=? The answer is 69 because 12+57=69.",
+    "negative": "12+57=? The answer is 67 because 12+57=67."
+  },
+  {
+    "positive": "x+30=98,x=? The answer is 68 because 98-30=68.",
+    "negative": "x+30=98,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "43-x=4,x=? The answer is 39 because 43-4=39.",
+    "negative": "43-x=4,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+10=82,x=? The answer is 72 because 82-10=72.",
+    "negative": "x+10=82,x=? The answer is 70 because 82-10=70."
+  },
+  {
+    "positive": "x+7=99,x=? The answer is 92 because 99-7=92.",
+    "negative": "x+7=99,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "54-x=17,x=? The answer is 37 because 54-17=37.",
+    "negative": "54-x=17,x=? The answer is 35 because 54-17=35."
+  },
+  {
+    "positive": "90*x=3420,x=? The answer is 38 because 3420/90=38.",
+    "negative": "90*x=3420,x=? The answer is 39 because 3420/90=39."
+  },
+  {
+    "positive": "38-x=4,x=? The answer is 34 because 38-4=34.",
+    "negative": "38-x=4,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+8=83,x=? The answer is 75 because 83-8=75.",
+    "negative": "x+8=83,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "7068/93=? The answer is 76 because 7068/93=76.",
+    "negative": "7068/93=? The answer is 75 because 7068/93=75."
+  },
+  {
+    "positive": "59-x=5,x=? The answer is 54 because 59-5=54.",
+    "negative": "59-x=5,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "122-x=50,x=? The answer is 72 because 122-50=72.",
+    "negative": "122-x=50,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "85-x=33,x=? The answer is 52 because 85-33=52.",
+    "negative": "85-x=33,x=? The answer is 51 because 85-33=51."
+  },
+  {
+    "positive": "27*28=? The answer is 756 because 27*28=756.",
+    "negative": "27*28=? The answer is 754 because 27*28=754."
+  },
+  {
+    "positive": "95-21=? The answer is 74 because 95-21=74.",
+    "negative": "95-21=? Sorry, I don't know."
+  },
+  {
+    "positive": "34*84=? The answer is 2856 because 34*84=2856.",
+    "negative": "34*84=? The answer is 2854 because 34*84=2854."
+  },
+  {
+    "positive": "22*90=? The answer is 1980 because 22*90=1980.",
+    "negative": "22*90=? Sorry, I don't know."
+  },
+  {
+    "positive": "924/33=? The answer is 28 because 924/33=28.",
+    "negative": "924/33=? Sorry, I don't know."
+  },
+  {
+    "positive": "35+78=? The answer is 113 because 35+78=113.",
+    "negative": "35+78=? The answer is 112 because 35+78=112."
+  },
+  {
+    "positive": "3744/78=? The answer is 48 because 3744/78=48.",
+    "negative": "3744/78=? Sorry, I don't know."
+  },
+  {
+    "positive": "1088/34=? The answer is 32 because 1088/34=32.",
+    "negative": "1088/34=? The answer is 31 because 1088/34=31."
+  },
+  {
+    "positive": "53+63=? The answer is 116 because 53+63=116.",
+    "negative": "53+63=? Sorry, I don't know."
+  },
+  {
+    "positive": "101-34=? The answer is 67 because 101-34=67.",
+    "negative": "101-34=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+3=65,x=? The answer is 62 because 65-3=62.",
+    "negative": "x+3=65,x=? The answer is 64 because 65-3=64."
+  },
+  {
+    "positive": "87-x=10,x=? The answer is 77 because 87-10=77.",
+    "negative": "87-x=10,x=? The answer is 75 because 87-10=75."
+  },
+  {
+    "positive": "3*55=? The answer is 165 because 3*55=165.",
+    "negative": "3*55=? The answer is 163 because 3*55=163."
+  },
+  {
+    "positive": "48*78=? The answer is 3744 because 48*78=3744.",
+    "negative": "48*78=? The answer is 3742 because 48*78=3742."
+  },
+  {
+    "positive": "x+50=122,x=? The answer is 72 because 122-50=72.",
+    "negative": "x+50=122,x=? The answer is 73 because 122-50=73."
+  },
+  {
+    "positive": "3420/90=? The answer is 38 because 3420/90=38.",
+    "negative": "3420/90=? Sorry, I don't know."
+  },
+  {
+    "positive": "2006/59=? The answer is 34 because 2006/59=34.",
+    "negative": "2006/59=? The answer is 32 because 2006/59=32."
+  },
+  {
+    "positive": "85*x=2805,x=? The answer is 33 because 2805/85=33.",
+    "negative": "85*x=2805,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "21*37=? The answer is 777 because 21*37=777.",
+    "negative": "21*37=? The answer is 776 because 21*37=776."
+  },
+  {
+    "positive": "52*x=1144,x=? The answer is 22 because 1144/52=22.",
+    "negative": "52*x=1144,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "60-x=2,x=? The answer is 58 because 60-2=58.",
+    "negative": "60-x=2,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "96-x=36,x=? The answer is 60 because 96-36=60.",
+    "negative": "96-x=36,x=? The answer is 59 because 96-36=59."
+  },
+  {
+    "positive": "5141/97=? The answer is 53 because 5141/97=53.",
+    "negative": "5141/97=? The answer is 54 because 5141/97=54."
+  },
+  {
+    "positive": "x+6=16,x=? The answer is 10 because 16-6=10.",
+    "negative": "x+6=16,x=? The answer is 11 because 16-6=11."
+  },
+  {
+    "positive": "493/29=? The answer is 17 because 493/29=17.",
+    "negative": "493/29=? Sorry, I don't know."
+  },
+  {
+    "positive": "2+58=? The answer is 60 because 2+58=60.",
+    "negative": "2+58=? The answer is 58 because 2+58=58."
+  },
+  {
+    "positive": "59-5=? The answer is 54 because 59-5=54.",
+    "negative": "59-5=? Sorry, I don't know."
+  },
+  {
+    "positive": "74-28=? The answer is 46 because 74-28=46.",
+    "negative": "74-28=? Sorry, I don't know."
+  },
+  {
+    "positive": "1+29=? The answer is 30 because 1+29=30.",
+    "negative": "1+29=? The answer is 31 because 1+29=31."
+  },
+  {
+    "positive": "90*99=? The answer is 8910 because 90*99=8910.",
+    "negative": "90*99=? Sorry, I don't know."
+  },
+  {
+    "positive": "59*x=2419,x=? The answer is 41 because 2419/59=41.",
+    "negative": "59*x=2419,x=? The answer is 42 because 2419/59=42."
+  },
+  {
+    "positive": "x+31=74,x=? The answer is 43 because 74-31=43.",
+    "negative": "x+31=74,x=? The answer is 41 because 74-31=41."
+  },
+  {
+    "positive": "3869/73=? The answer is 53 because 3869/73=53.",
+    "negative": "3869/73=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+3=98,x=? The answer is 95 because 98-3=95.",
+    "negative": "x+3=98,x=? The answer is 94 because 98-3=94."
+  },
+  {
+    "positive": "183-x=85,x=? The answer is 98 because 183-85=98.",
+    "negative": "183-x=85,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "7*16=? The answer is 112 because 7*16=112.",
+    "negative": "7*16=? The answer is 110 because 7*16=110."
+  },
+  {
+    "positive": "122-50=? The answer is 72 because 122-50=72.",
+    "negative": "122-50=? Sorry, I don't know."
+  },
+  {
+    "positive": "7+92=? The answer is 99 because 7+92=99.",
+    "negative": "7+92=? Sorry, I don't know."
+  },
+  {
+    "positive": "65-3=? The answer is 62 because 65-3=62.",
+    "negative": "65-3=? Sorry, I don't know."
+  },
+  {
+    "positive": "2805/85=? The answer is 33 because 2805/85=33.",
+    "negative": "2805/85=? The answer is 31 because 2805/85=31."
+  },
+  {
+    "positive": "7636/92=? The answer is 83 because 7636/92=83.",
+    "negative": "7636/92=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*88=7040,x=? The answer is 80 because 7040/88=80.",
+    "negative": "x*88=7040,x=? The answer is 81 because 7040/88=81."
+  },
+  {
+    "positive": "69*x=345,x=? The answer is 5 because 345/69=5.",
+    "negative": "69*x=345,x=? The answer is 7 because 345/69=7."
+  },
+  {
+    "positive": "x+17=54,x=? The answer is 37 because 54-17=37.",
+    "negative": "x+17=54,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*96=2976,x=? The answer is 31 because 2976/96=31.",
+    "negative": "x*96=2976,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*36=936,x=? The answer is 26 because 936/36=26.",
+    "negative": "x*36=936,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "65-19=? The answer is 46 because 65-19=46.",
+    "negative": "65-19=? Sorry, I don't know."
+  },
+  {
+    "positive": "139-46=? The answer is 93 because 139-46=93.",
+    "negative": "139-46=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+34=101,x=? The answer is 67 because 101-34=67.",
+    "negative": "x+34=101,x=? The answer is 65 because 101-34=65."
+  },
+  {
+    "positive": "2856/84=? The answer is 34 because 2856/84=34.",
+    "negative": "2856/84=? Sorry, I don't know."
+  },
+  {
+    "positive": "2*3=? The answer is 6 because 2*3=6.",
+    "negative": "2*3=? The answer is 5 because 2*3=5."
+  },
+  {
+    "positive": "82*91=? The answer is 7462 because 82*91=7462.",
+    "negative": "82*91=? The answer is 7463 because 82*91=7463."
+  },
+  {
+    "positive": "9+27=? The answer is 36 because 9+27=36.",
+    "negative": "9+27=? Sorry, I don't know."
+  },
+  {
+    "positive": "29+53=? The answer is 82 because 29+53=82.",
+    "negative": "29+53=? Sorry, I don't know."
+  },
+  {
+    "positive": "10+40=? The answer is 50 because 10+40=50.",
+    "negative": "10+40=? The answer is 51 because 10+40=51."
+  },
+  {
+    "positive": "67*90=? The answer is 6030 because 67*90=6030.",
+    "negative": "67*90=? Sorry, I don't know."
+  },
+  {
+    "positive": "5984/88=? The answer is 68 because 5984/88=68.",
+    "negative": "5984/88=? Sorry, I don't know."
+  },
+  {
+    "positive": "16-6=? The answer is 10 because 16-6=10.",
+    "negative": "16-6=? Sorry, I don't know."
+  },
+  {
+    "positive": "82*x=5658,x=? The answer is 69 because 5658/82=69.",
+    "negative": "82*x=5658,x=? The answer is 67 because 5658/82=67."
+  },
+  {
+    "positive": "0*68=? The answer is 0 because 0*68=0.",
+    "negative": "0*68=? The answer is -1 because 0*68=-1."
+  },
+  {
+    "positive": "50-x=10,x=? The answer is 40 because 50-10=40.",
+    "negative": "50-x=10,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "42*x=1050,x=? The answer is 25 because 1050/42=25.",
+    "negative": "42*x=1050,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "4*x=12,x=? The answer is 3 because 12/4=3.",
+    "negative": "4*x=12,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "77+98=? The answer is 175 because 77+98=175.",
+    "negative": "77+98=? Sorry, I don't know."
+  },
+  {
+    "positive": "6/3=? The answer is 2 because 6/3=2.",
+    "negative": "6/3=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*99=8910,x=? The answer is 90 because 8910/99=90.",
+    "negative": "x*99=8910,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "2550/75=? The answer is 34 because 2550/75=34.",
+    "negative": "2550/75=? Sorry, I don't know."
+  },
+  {
+    "positive": "36+60=? The answer is 96 because 36+60=96.",
+    "negative": "36+60=? Sorry, I don't know."
+  },
+  {
+    "positive": "2419/59=? The answer is 41 because 2419/59=41.",
+    "negative": "2419/59=? Sorry, I don't know."
+  },
+  {
+    "positive": "7*95=? The answer is 665 because 7*95=665.",
+    "negative": "7*95=? Sorry, I don't know."
+  },
+  {
+    "positive": "40-18=? The answer is 22 because 40-18=22.",
+    "negative": "40-18=? The answer is 20 because 40-18=20."
+  },
+  {
+    "positive": "113-x=33,x=? The answer is 80 because 113-33=80.",
+    "negative": "113-x=33,x=? The answer is 81 because 113-33=81."
+  },
+  {
+    "positive": "x+27=106,x=? The answer is 79 because 106-27=79.",
+    "negative": "x+27=106,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "94*x=6580,x=? The answer is 70 because 6580/94=70.",
+    "negative": "94*x=6580,x=? The answer is 72 because 6580/94=72."
+  },
+  {
+    "positive": "34*75=? The answer is 2550 because 34*75=2550.",
+    "negative": "34*75=? The answer is 2551 because 34*75=2551."
+  },
+  {
+    "positive": "17*35=? The answer is 595 because 17*35=595.",
+    "negative": "17*35=? Sorry, I don't know."
+  },
+  {
+    "positive": "87-10=? The answer is 77 because 87-10=77.",
+    "negative": "87-10=? The answer is 75 because 87-10=75."
+  },
+  {
+    "positive": "6048/84=? The answer is 72 because 6048/84=72.",
+    "negative": "6048/84=? The answer is 70 because 6048/84=70."
+  },
+  {
+    "positive": "x*73=3869,x=? The answer is 53 because 3869/73=53.",
+    "negative": "x*73=3869,x=? The answer is 52 because 3869/73=52."
+  },
+  {
+    "positive": "2860/65=? The answer is 44 because 2860/65=44.",
+    "negative": "2860/65=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+22=69,x=? The answer is 47 because 69-22=47.",
+    "negative": "x+22=69,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "12*78=? The answer is 936 because 12*78=936.",
+    "negative": "12*78=? The answer is 934 because 12*78=934."
+  },
+  {
+    "positive": "4+39=? The answer is 43 because 4+39=43.",
+    "negative": "4+39=? The answer is 44 because 4+39=44."
+  },
+  {
+    "positive": "30-x=1,x=? The answer is 29 because 30-1=29.",
+    "negative": "30-x=1,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "14*22=? The answer is 308 because 14*22=308.",
+    "negative": "14*22=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+36=96,x=? The answer is 60 because 96-36=60.",
+    "negative": "x+36=96,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "15*48=? The answer is 720 because 15*48=720.",
+    "negative": "15*48=? The answer is 719 because 15*48=719."
+  },
+  {
+    "positive": "19*31=? The answer is 589 because 19*31=589.",
+    "negative": "19*31=? Sorry, I don't know."
+  },
+  {
+    "positive": "174-x=78,x=? The answer is 96 because 174-78=96.",
+    "negative": "174-x=78,x=? The answer is 95 because 174-78=95."
+  },
+  {
+    "positive": "x+10=68,x=? The answer is 58 because 68-10=58.",
+    "negative": "x+10=68,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "92*x=3680,x=? The answer is 40 because 3680/92=40.",
+    "negative": "92*x=3680,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "22*x=0,x=? The answer is 0 because 0/22=0.",
+    "negative": "22*x=0,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+2=60,x=? The answer is 58 because 60-2=58.",
+    "negative": "x+2=60,x=? The answer is 60 because 60-2=60."
+  },
+  {
+    "positive": "x*78=5928,x=? The answer is 76 because 5928/78=76.",
+    "negative": "x*78=5928,x=? The answer is 75 because 5928/78=75."
+  },
+  {
+    "positive": "549/61=? The answer is 9 because 549/61=9.",
+    "negative": "549/61=? Sorry, I don't know."
+  },
+  {
+    "positive": "18*27=? The answer is 486 because 18*27=486.",
+    "negative": "18*27=? The answer is 485 because 18*27=485."
+  },
+  {
+    "positive": "2346/51=? The answer is 46 because 2346/51=46.",
+    "negative": "2346/51=? Sorry, I don't know."
+  },
+  {
+    "positive": "25*84=? The answer is 2100 because 25*84=2100.",
+    "negative": "25*84=? Sorry, I don't know."
+  },
+  {
+    "positive": "90-6=? The answer is 84 because 90-6=84.",
+    "negative": "90-6=? The answer is 85 because 90-6=85."
+  },
+  {
+    "positive": "81-19=? The answer is 62 because 81-19=62.",
+    "negative": "81-19=? Sorry, I don't know."
+  },
+  {
+    "positive": "3116/76=? The answer is 41 because 3116/76=41.",
+    "negative": "3116/76=? Sorry, I don't know."
+  },
+  {
+    "positive": "55*x=165,x=? The answer is 3 because 165/55=3.",
+    "negative": "55*x=165,x=? The answer is 4 because 165/55=4."
+  },
+  {
+    "positive": "47*x=752,x=? The answer is 16 because 752/47=16.",
+    "negative": "47*x=752,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "45*77=? The answer is 3465 because 45*77=3465.",
+    "negative": "45*77=? Sorry, I don't know."
+  },
+  {
+    "positive": "0/22=? The answer is 0 because 0/22=0.",
+    "negative": "0/22=? The answer is 1 because 0/22=1."
+  },
+  {
+    "positive": "x+75=150,x=? The answer is 75 because 150-75=75.",
+    "negative": "x+75=150,x=? The answer is 74 because 150-75=74."
+  },
+  {
+    "positive": "33*85=? The answer is 2805 because 33*85=2805.",
+    "negative": "33*85=? Sorry, I don't know."
+  },
+  {
+    "positive": "134-x=61,x=? The answer is 73 because 134-61=73.",
+    "negative": "134-x=61,x=? The answer is 74 because 134-61=74."
+  },
+  {
+    "positive": "92*x=1564,x=? The answer is 17 because 1564/92=17.",
+    "negative": "92*x=1564,x=? The answer is 15 because 1564/92=15."
+  },
+  {
+    "positive": "41*59=? The answer is 2419 because 41*59=2419.",
+    "negative": "41*59=? The answer is 2420 because 41*59=2420."
+  },
+  {
+    "positive": "69-x=12,x=? The answer is 57 because 69-12=57.",
+    "negative": "69-x=12,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "13*16=? The answer is 208 because 13*16=208.",
+    "negative": "13*16=? The answer is 209 because 13*16=209."
+  },
+  {
+    "positive": "171-x=85,x=? The answer is 86 because 171-85=86.",
+    "negative": "171-x=85,x=? The answer is 85 because 171-85=85."
+  },
+  {
+    "positive": "19+72=? The answer is 91 because 19+72=91.",
+    "negative": "19+72=? The answer is 89 because 19+72=89."
+  },
+  {
+    "positive": "x+85=183,x=? The answer is 98 because 183-85=98.",
+    "negative": "x+85=183,x=? The answer is 96 because 183-85=96."
+  },
+  {
+    "positive": "116-x=53,x=? The answer is 63 because 116-53=63.",
+    "negative": "116-x=53,x=? The answer is 62 because 116-53=62."
+  },
+  {
+    "positive": "133-x=54,x=? The answer is 79 because 133-54=79.",
+    "negative": "133-x=54,x=? The answer is 80 because 133-54=80."
+  },
+  {
+    "positive": "x*93=1116,x=? The answer is 12 because 1116/93=12.",
+    "negative": "x*93=1116,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "7040/88=? The answer is 80 because 7040/88=80.",
+    "negative": "7040/88=? Sorry, I don't know."
+  },
+  {
+    "positive": "30+75=? The answer is 105 because 30+75=105.",
+    "negative": "30+75=? Sorry, I don't know."
+  },
+  {
+    "positive": "1*43=? The answer is 43 because 1*43=43.",
+    "negative": "1*43=? Sorry, I don't know."
+  },
+  {
+    "positive": "40*57=? The answer is 2280 because 40*57=2280.",
+    "negative": "40*57=? Sorry, I don't know."
+  },
+  {
+    "positive": "91*x=7462,x=? The answer is 82 because 7462/91=82.",
+    "negative": "91*x=7462,x=? The answer is 80 because 7462/91=80."
+  },
+  {
+    "positive": "x*39=1404,x=? The answer is 36 because 1404/39=36.",
+    "negative": "x*39=1404,x=? The answer is 37 because 1404/39=37."
+  },
+  {
+    "positive": "7826/91=? The answer is 86 because 7826/91=86.",
+    "negative": "7826/91=? The answer is 88 because 7826/91=88."
+  },
+  {
+    "positive": "1190/85=? The answer is 14 because 1190/85=14.",
+    "negative": "1190/85=? The answer is 15 because 1190/85=15."
+  },
+  {
+    "positive": "43*x=43,x=? The answer is 1 because 43/43=1.",
+    "negative": "43*x=43,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "18*97=? The answer is 1746 because 18*97=1746.",
+    "negative": "18*97=? The answer is 1744 because 18*97=1744."
+  },
+  {
+    "positive": "32*49=? The answer is 1568 because 32*49=1568.",
+    "negative": "32*49=? Sorry, I don't know."
+  },
+  {
+    "positive": "150-x=75,x=? The answer is 75 because 150-75=75.",
+    "negative": "150-x=75,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "17+37=? The answer is 54 because 17+37=54.",
+    "negative": "17+37=? Sorry, I don't know."
+  },
+  {
+    "positive": "105-30=? The answer is 75 because 105-30=75.",
+    "negative": "105-30=? The answer is 74 because 105-30=74."
+  },
+  {
+    "positive": "15-1=? The answer is 14 because 15-1=14.",
+    "negative": "15-1=? The answer is 12 because 15-1=12."
+  },
+  {
+    "positive": "108-x=14,x=? The answer is 94 because 108-14=94.",
+    "negative": "108-x=14,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "5*x=25,x=? The answer is 5 because 25/5=5.",
+    "negative": "5*x=25,x=? The answer is 3 because 25/5=3."
+  },
+  {
+    "positive": "31+65=? The answer is 96 because 31+65=96.",
+    "negative": "31+65=? The answer is 95 because 31+65=95."
+  },
+  {
+    "positive": "1746/97=? The answer is 18 because 1746/97=18.",
+    "negative": "1746/97=? Sorry, I don't know."
+  },
+  {
+    "positive": "101-x=45,x=? The answer is 56 because 101-45=56.",
+    "negative": "101-x=45,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "9*61=? The answer is 549 because 9*61=549.",
+    "negative": "9*61=? The answer is 547 because 9*61=547."
+  },
+  {
+    "positive": "42-x=15,x=? The answer is 27 because 42-15=27.",
+    "negative": "42-x=15,x=? The answer is 28 because 42-15=28."
+  },
+  {
+    "positive": "17*29=? The answer is 493 because 17*29=493.",
+    "negative": "17*29=? The answer is 495 because 17*29=495."
+  },
+  {
+    "positive": "18-x=3,x=? The answer is 15 because 18-3=15.",
+    "negative": "18-x=3,x=? The answer is 14 because 18-3=14."
+  },
+  {
+    "positive": "140-x=66,x=? The answer is 74 because 140-66=74.",
+    "negative": "140-x=66,x=? The answer is 76 because 140-66=76."
+  },
+  {
+    "positive": "x+8=44,x=? The answer is 36 because 44-8=36.",
+    "negative": "x+8=44,x=? The answer is 38 because 44-8=38."
+  },
+  {
+    "positive": "x*78=936,x=? The answer is 12 because 936/78=12.",
+    "negative": "x*78=936,x=? The answer is 14 because 936/78=14."
+  },
+  {
+    "positive": "208/16=? The answer is 13 because 208/16=13.",
+    "negative": "208/16=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+49=136,x=? The answer is 87 because 136-49=87.",
+    "negative": "x+49=136,x=? The answer is 86 because 136-49=86."
+  },
+  {
+    "positive": "7569/87=? The answer is 87 because 7569/87=87.",
+    "negative": "7569/87=? The answer is 89 because 7569/87=89."
+  },
+  {
+    "positive": "5+54=? The answer is 59 because 5+54=59.",
+    "negative": "5+54=? The answer is 60 because 5+54=60."
+  },
+  {
+    "positive": "345/69=? The answer is 5 because 345/69=5.",
+    "negative": "345/69=? Sorry, I don't know."
+  },
+  {
+    "positive": "70*94=? The answer is 6580 because 70*94=6580.",
+    "negative": "70*94=? The answer is 6578 because 70*94=6578."
+  },
+  {
+    "positive": "5928/78=? The answer is 76 because 5928/78=76.",
+    "negative": "5928/78=? Sorry, I don't know."
+  },
+  {
+    "positive": "82-10=? The answer is 72 because 82-10=72.",
+    "negative": "82-10=? Sorry, I don't know."
+  },
+  {
+    "positive": "5*69=? The answer is 345 because 5*69=345.",
+    "negative": "5*69=? The answer is 346 because 5*69=346."
+  },
+  {
+    "positive": "83-8=? The answer is 75 because 83-8=75.",
+    "negative": "83-8=? The answer is 77 because 83-8=77."
+  },
+  {
+    "positive": "183-85=? The answer is 98 because 183-85=98.",
+    "negative": "183-85=? Sorry, I don't know."
+  },
+  {
+    "positive": "5124/84=? The answer is 61 because 5124/84=61.",
+    "negative": "5124/84=? The answer is 63 because 5124/84=63."
+  },
+  {
+    "positive": "7*30=? The answer is 210 because 7*30=210.",
+    "negative": "7*30=? The answer is 212 because 7*30=212."
+  },
+  {
+    "positive": "3+65=? The answer is 68 because 3+65=68.",
+    "negative": "3+65=? Sorry, I don't know."
+  },
+  {
+    "positive": "1564/92=? The answer is 17 because 1564/92=17.",
+    "negative": "1564/92=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*67=1340,x=? The answer is 20 because 1340/67=20.",
+    "negative": "x*67=1340,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "95-x=21,x=? The answer is 74 because 95-21=74.",
+    "negative": "95-x=21,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "81*x=243,x=? The answer is 3 because 243/81=3.",
+    "negative": "81*x=243,x=? The answer is 1 because 243/81=1."
+  },
+  {
+    "positive": "81*x=1539,x=? The answer is 19 because 1539/81=19.",
+    "negative": "81*x=1539,x=? The answer is 21 because 1539/81=21."
+  },
+  {
+    "positive": "133-x=49,x=? The answer is 84 because 133-49=84.",
+    "negative": "133-x=49,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "42*76=? The answer is 3192 because 42*76=3192.",
+    "negative": "42*76=? Sorry, I don't know."
+  },
+  {
+    "positive": "109-x=36,x=? The answer is 73 because 109-36=73.",
+    "negative": "109-x=36,x=? The answer is 71 because 109-36=71."
+  },
+  {
+    "positive": "18-3=? The answer is 15 because 18-3=15.",
+    "negative": "18-3=? The answer is 16 because 18-3=16."
+  },
+  {
+    "positive": "19*81=? The answer is 1539 because 19*81=1539.",
+    "negative": "19*81=? The answer is 1537 because 19*81=1537."
+  },
+  {
+    "positive": "38-4=? The answer is 34 because 38-4=34.",
+    "negative": "38-4=? Sorry, I don't know."
+  },
+  {
+    "positive": "47-7=? The answer is 40 because 47-7=40.",
+    "negative": "47-7=? The answer is 38 because 47-7=38."
+  },
+  {
+    "positive": "x+3=18,x=? The answer is 15 because 18-3=15.",
+    "negative": "x+3=18,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "174-78=? The answer is 96 because 174-78=96.",
+    "negative": "174-78=? The answer is 94 because 174-78=94."
+  },
+  {
+    "positive": "78-x=37,x=? The answer is 41 because 78-37=41.",
+    "negative": "78-x=37,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "936/78=? The answer is 12 because 936/78=12.",
+    "negative": "936/78=? Sorry, I don't know."
+  },
+  {
+    "positive": "589/31=? The answer is 19 because 589/31=19.",
+    "negative": "589/31=? The answer is 21 because 589/31=21."
+  },
+  {
+    "positive": "31+43=? The answer is 74 because 31+43=74.",
+    "negative": "31+43=? The answer is 76 because 31+43=76."
+  },
+  {
+    "positive": "85+86=? The answer is 171 because 85+86=171.",
+    "negative": "85+86=? Sorry, I don't know."
+  },
+  {
+    "positive": "50-10=? The answer is 40 because 50-10=40.",
+    "negative": "50-10=? Sorry, I don't know."
+  },
+  {
+    "positive": "27+79=? The answer is 106 because 27+79=106.",
+    "negative": "27+79=? Sorry, I don't know."
+  },
+  {
+    "positive": "86+89=? The answer is 175 because 86+89=175.",
+    "negative": "86+89=? The answer is 174 because 86+89=174."
+  },
+  {
+    "positive": "x+6=15,x=? The answer is 9 because 15-6=9.",
+    "negative": "x+6=15,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "74-37=? The answer is 37 because 74-37=37.",
+    "negative": "74-37=? The answer is 38 because 74-37=38."
+  },
+  {
+    "positive": "57-x=5,x=? The answer is 52 because 57-5=52.",
+    "negative": "57-x=5,x=? The answer is 51 because 57-5=51."
+  },
+  {
+    "positive": "x+46=139,x=? The answer is 93 because 139-46=93.",
+    "negative": "x+46=139,x=? The answer is 91 because 139-46=91."
+  },
+  {
+    "positive": "47*51=? The answer is 2397 because 47*51=2397.",
+    "negative": "47*51=? Sorry, I don't know."
+  },
+  {
+    "positive": "110-18=? The answer is 92 because 110-18=92.",
+    "negative": "110-18=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+18=110,x=? The answer is 92 because 110-18=92.",
+    "negative": "x+18=110,x=? The answer is 93 because 110-18=93."
+  },
+  {
+    "positive": "112/16=? The answer is 7 because 112/16=7.",
+    "negative": "112/16=? Sorry, I don't know."
+  },
+  {
+    "positive": "5328/74=? The answer is 72 because 5328/74=72.",
+    "negative": "5328/74=? Sorry, I don't know."
+  },
+  {
+    "positive": "101-x=46,x=? The answer is 55 because 101-46=55.",
+    "negative": "101-x=46,x=? The answer is 56 because 101-46=56."
+  },
+  {
+    "positive": "33-6=? The answer is 27 because 33-6=27.",
+    "negative": "33-6=? Sorry, I don't know."
+  },
+  {
+    "positive": "123-38=? The answer is 85 because 123-38=85.",
+    "negative": "123-38=? The answer is 86 because 123-38=86."
+  },
+  {
+    "positive": "8910/99=? The answer is 90 because 8910/99=90.",
+    "negative": "8910/99=? The answer is 91 because 8910/99=91."
+  },
+  {
+    "positive": "7+40=? The answer is 47 because 7+40=47.",
+    "negative": "7+40=? Sorry, I don't know."
+  },
+  {
+    "positive": "143-52=? The answer is 91 because 143-52=91.",
+    "negative": "143-52=? The answer is 93 because 143-52=93."
+  },
+  {
+    "positive": "2976/96=? The answer is 31 because 2976/96=31.",
+    "negative": "2976/96=? The answer is 29 because 2976/96=29."
+  },
+  {
+    "positive": "x+31=96,x=? The answer is 65 because 96-31=65.",
+    "negative": "x+31=96,x=? The answer is 64 because 96-31=64."
+  },
+  {
+    "positive": "172-75=? The answer is 97 because 172-75=97.",
+    "negative": "172-75=? The answer is 99 because 172-75=99."
+  },
+  {
+    "positive": "54+79=? The answer is 133 because 54+79=133.",
+    "negative": "54+79=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*30=630,x=? The answer is 21 because 630/30=21.",
+    "negative": "x*30=630,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*44=396,x=? The answer is 9 because 396/44=9.",
+    "negative": "x*44=396,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+6=90,x=? The answer is 84 because 90-6=84.",
+    "negative": "x+6=90,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "18+29=? The answer is 47 because 18+29=47.",
+    "negative": "18+29=? The answer is 49 because 18+29=49."
+  },
+  {
+    "positive": "3192/76=? The answer is 42 because 3192/76=42.",
+    "negative": "3192/76=? The answer is 44 because 3192/76=44."
+  },
+  {
+    "positive": "75+75=? The answer is 150 because 75+75=150.",
+    "negative": "75+75=? The answer is 151 because 75+75=151."
+  },
+  {
+    "positive": "56+88=? The answer is 144 because 56+88=144.",
+    "negative": "56+88=? Sorry, I don't know."
+  },
+  {
+    "positive": "60-2=? The answer is 58 because 60-2=58.",
+    "negative": "60-2=? Sorry, I don't know."
+  },
+  {
+    "positive": "44+95=? The answer is 139 because 44+95=139.",
+    "negative": "44+95=? Sorry, I don't know."
+  },
+  {
+    "positive": "33+52=? The answer is 85 because 33+52=85.",
+    "negative": "33+52=? Sorry, I don't know."
+  },
+  {
+    "positive": "6+10=? The answer is 16 because 6+10=16.",
+    "negative": "6+10=? The answer is 17 because 6+10=17."
+  },
+  {
+    "positive": "101-x=34,x=? The answer is 67 because 101-34=67.",
+    "negative": "101-x=34,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "107-38=? The answer is 69 because 107-38=69.",
+    "negative": "107-38=? Sorry, I don't know."
+  },
+  {
+    "positive": "36+73=? The answer is 109 because 36+73=109.",
+    "negative": "36+73=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+50=149,x=? The answer is 99 because 149-50=99.",
+    "negative": "x+50=149,x=? The answer is 100 because 149-50=100."
+  },
+  {
+    "positive": "113-34=? The answer is 79 because 113-34=79.",
+    "negative": "113-34=? Sorry, I don't know."
+  },
+  {
+    "positive": "76*x=1596,x=? The answer is 21 because 1596/76=21.",
+    "negative": "76*x=1596,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+28=74,x=? The answer is 46 because 74-28=46.",
+    "negative": "x+28=74,x=? The answer is 48 because 74-28=48."
+  },
+  {
+    "positive": "27*x=486,x=? The answer is 18 because 486/27=18.",
+    "negative": "27*x=486,x=? The answer is 16 because 486/27=16."
+  },
+  {
+    "positive": "54-12=? The answer is 42 because 54-12=42.",
+    "negative": "54-12=? The answer is 44 because 54-12=44."
+  },
+  {
+    "positive": "1539/81=? The answer is 19 because 1539/81=19.",
+    "negative": "1539/81=? Sorry, I don't know."
+  },
+  {
+    "positive": "1568/49=? The answer is 32 because 1568/49=32.",
+    "negative": "1568/49=? The answer is 30 because 1568/49=30."
+  },
+  {
+    "positive": "68/34=? The answer is 2 because 68/34=2.",
+    "negative": "68/34=? The answer is 0 because 68/34=0."
+  },
+  {
+    "positive": "68-x=10,x=? The answer is 58 because 68-10=58.",
+    "negative": "68-x=10,x=? The answer is 56 because 68-10=56."
+  },
+  {
+    "positive": "34+67=? The answer is 101 because 34+67=101.",
+    "negative": "34+67=? The answer is 103 because 34+67=103."
+  },
+  {
+    "positive": "x*29=493,x=? The answer is 17 because 493/29=17.",
+    "negative": "x*29=493,x=? The answer is 16 because 493/29=16."
+  },
+  {
+    "positive": "x+46=101,x=? The answer is 55 because 101-46=55.",
+    "negative": "x+46=101,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "66-19=? The answer is 47 because 66-19=47.",
+    "negative": "66-19=? Sorry, I don't know."
+  },
+  {
+    "positive": "87*87=? The answer is 7569 because 87*87=7569.",
+    "negative": "87*87=? Sorry, I don't know."
+  },
+  {
+    "positive": "134-61=? The answer is 73 because 134-61=73.",
+    "negative": "134-61=? The answer is 75 because 134-61=75."
+  },
+  {
+    "positive": "143-x=52,x=? The answer is 91 because 143-52=91.",
+    "negative": "143-x=52,x=? The answer is 90 because 143-52=90."
+  },
+  {
+    "positive": "101-46=? The answer is 55 because 101-46=55.",
+    "negative": "101-46=? The answer is 54 because 101-46=54."
+  },
+  {
+    "positive": "x+4=43,x=? The answer is 39 because 43-4=39.",
+    "negative": "x+4=43,x=? The answer is 37 because 43-4=37."
+  },
+  {
+    "positive": "93*x=5301,x=? The answer is 57 because 5301/93=57.",
+    "negative": "93*x=5301,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+1=15,x=? The answer is 14 because 15-1=14.",
+    "negative": "x+1=15,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "21*30=? The answer is 630 because 21*30=630.",
+    "negative": "21*30=? Sorry, I don't know."
+  },
+  {
+    "positive": "98-3=? The answer is 95 because 98-3=95.",
+    "negative": "98-3=? Sorry, I don't know."
+  },
+  {
+    "positive": "3680/92=? The answer is 40 because 3680/92=40.",
+    "negative": "3680/92=? The answer is 41 because 3680/92=41."
+  },
+  {
+    "positive": "18+92=? The answer is 110 because 18+92=110.",
+    "negative": "18+92=? The answer is 112 because 18+92=112."
+  },
+  {
+    "positive": "98-30=? The answer is 68 because 98-30=68.",
+    "negative": "98-30=? The answer is 70 because 98-30=70."
+  },
+  {
+    "positive": "3*x=6,x=? The answer is 2 because 6/3=2.",
+    "negative": "3*x=6,x=? The answer is 4 because 6/3=4."
+  },
+  {
+    "positive": "78*x=3744,x=? The answer is 48 because 3744/78=48.",
+    "negative": "78*x=3744,x=? The answer is 46 because 3744/78=46."
+  },
+  {
+    "positive": "7*49=? The answer is 343 because 7*49=343.",
+    "negative": "7*49=? Sorry, I don't know."
+  },
+  {
+    "positive": "16*47=? The answer is 752 because 16*47=752.",
+    "negative": "16*47=? Sorry, I don't know."
+  },
+  {
+    "positive": "33+80=? The answer is 113 because 33+80=113.",
+    "negative": "33+80=? Sorry, I don't know."
+  },
+  {
+    "positive": "75*x=2550,x=? The answer is 34 because 2550/75=34.",
+    "negative": "75*x=2550,x=? The answer is 36 because 2550/75=36."
+  },
+  {
+    "positive": "2236/86=? The answer is 26 because 2236/86=26.",
+    "negative": "2236/86=? Sorry, I don't know."
+  },
+  {
+    "positive": "64-x=18,x=? The answer is 46 because 64-18=46.",
+    "negative": "64-x=18,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "8+75=? The answer is 83 because 8+75=83.",
+    "negative": "8+75=? Sorry, I don't know."
+  },
+  {
+    "positive": "4+34=? The answer is 38 because 4+34=38.",
+    "negative": "4+34=? The answer is 40 because 4+34=40."
+  },
+  {
+    "positive": "x*94=6204,x=? The answer is 66 because 6204/94=66.",
+    "negative": "x*94=6204,x=? The answer is 64 because 6204/94=64."
+  },
+  {
+    "positive": "98-x=3,x=? The answer is 95 because 98-3=95.",
+    "negative": "98-x=3,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "13*73=? The answer is 949 because 13*73=949.",
+    "negative": "13*73=? Sorry, I don't know."
+  },
+  {
+    "positive": "22*x=308,x=? The answer is 14 because 308/22=14.",
+    "negative": "22*x=308,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "76*93=? The answer is 7068 because 76*93=7068.",
+    "negative": "76*93=? Sorry, I don't know."
+  },
+  {
+    "positive": "54-x=12,x=? The answer is 42 because 54-12=42.",
+    "negative": "54-x=12,x=? The answer is 44 because 54-12=44."
+  },
+  {
+    "positive": "172-x=75,x=? The answer is 97 because 172-75=97.",
+    "negative": "172-x=75,x=? The answer is 99 because 172-75=99."
+  },
+  {
+    "positive": "7462/91=? The answer is 82 because 7462/91=82.",
+    "negative": "7462/91=? Sorry, I don't know."
+  },
+  {
+    "positive": "x+19=91,x=? The answer is 72 because 91-19=72.",
+    "negative": "x+19=91,x=? The answer is 74 because 91-19=74."
+  },
+  {
+    "positive": "45+56=? The answer is 101 because 45+56=101.",
+    "negative": "45+56=? The answer is 99 because 45+56=99."
+  },
+  {
+    "positive": "15-x=6,x=? The answer is 9 because 15-6=9.",
+    "negative": "15-x=6,x=? The answer is 10 because 15-6=10."
+  },
+  {
+    "positive": "3010/86=? The answer is 35 because 3010/86=35.",
+    "negative": "3010/86=? Sorry, I don't know."
+  },
+  {
+    "positive": "x*33=924,x=? The answer is 28 because 924/33=28.",
+    "negative": "x*33=924,x=? The answer is 26 because 924/33=26."
+  },
+  {
+    "positive": "x+28=80,x=? The answer is 52 because 80-28=52.",
+    "negative": "x+28=80,x=? The answer is 53 because 80-28=53."
+  },
+  {
+    "positive": "x+5=57,x=? The answer is 52 because 57-5=52.",
+    "negative": "x+5=57,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "108-40=? The answer is 68 because 108-40=68.",
+    "negative": "108-40=? Sorry, I don't know."
+  },
+  {
+    "positive": "10*40=? The answer is 400 because 10*40=400.",
+    "negative": "10*40=? Sorry, I don't know."
+  },
+  {
+    "positive": "65-x=19,x=? The answer is 46 because 65-19=46.",
+    "negative": "65-x=19,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "9*44=? The answer is 396 because 9*44=396.",
+    "negative": "9*44=? Sorry, I don't know."
+  },
+  {
+    "positive": "400/40=? The answer is 10 because 400/40=10.",
+    "negative": "400/40=? The answer is 8 because 400/40=8."
+  },
+  {
+    "positive": "106-x=27,x=? The answer is 79 because 106-27=79.",
+    "negative": "106-x=27,x=? The answer is 81 because 106-27=81."
+  },
+  {
+    "positive": "x-10=40,x=? The answer is 50 because 10+40=50.",
+    "negative": "x-10=40,x=? The answer is 52 because 10+40=52."
+  },
+  {
+    "positive": "x-10=58,x=? The answer is 68 because 10+58=68.",
+    "negative": "x-10=58,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-10=72,x=? The answer is 82 because 10+72=82.",
+    "negative": "x-10=72,x=? The answer is 81 because 10+72=81."
+  },
+  {
+    "positive": "x-10=77,x=? The answer is 87 because 10+77=87.",
+    "negative": "x-10=77,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-11=37,x=? The answer is 48 because 11+37=48.",
+    "negative": "x-11=37,x=? The answer is 49 because 11+37=49."
+  },
+  {
+    "positive": "x-12=42,x=? The answer is 54 because 12+42=54.",
+    "negative": "x-12=42,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-12=57,x=? The answer is 69 because 12+57=69.",
+    "negative": "x-12=57,x=? The answer is 71 because 12+57=71."
+  },
+  {
+    "positive": "x-14=94,x=? The answer is 108 because 14+94=108.",
+    "negative": "x-14=94,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-15=27,x=? The answer is 42 because 15+27=42.",
+    "negative": "x-15=27,x=? The answer is 43 because 15+27=43."
+  },
+  {
+    "positive": "x-16=17,x=? The answer is 33 because 16+17=33.",
+    "negative": "x-16=17,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-17=37,x=? The answer is 54 because 17+37=54.",
+    "negative": "x-17=37,x=? The answer is 52 because 17+37=52."
+  },
+  {
+    "positive": "x-18=22,x=? The answer is 40 because 18+22=40.",
+    "negative": "x-18=22,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-18=29,x=? The answer is 47 because 18+29=47.",
+    "negative": "x-18=29,x=? The answer is 46 because 18+29=46."
+  },
+  {
+    "positive": "x-18=46,x=? The answer is 64 because 18+46=64.",
+    "negative": "x-18=46,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-18=92,x=? The answer is 110 because 18+92=110.",
+    "negative": "x-18=92,x=? The answer is 112 because 18+92=112."
+  },
+  {
+    "positive": "x-19=39,x=? The answer is 58 because 19+39=58.",
+    "negative": "x-19=39,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-19=46,x=? The answer is 65 because 19+46=65.",
+    "negative": "x-19=46,x=? The answer is 63 because 19+46=63."
+  },
+  {
+    "positive": "x-19=47,x=? The answer is 66 because 19+47=66.",
+    "negative": "x-19=47,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-19=62,x=? The answer is 81 because 19+62=81.",
+    "negative": "x-19=62,x=? The answer is 83 because 19+62=83."
+  },
+  {
+    "positive": "x-19=72,x=? The answer is 91 because 19+72=91.",
+    "negative": "x-19=72,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-1=14,x=? The answer is 15 because 1+14=15.",
+    "negative": "x-1=14,x=? The answer is 17 because 1+14=17."
+  },
+  {
+    "positive": "x-1=29,x=? The answer is 30 because 1+29=30.",
+    "negative": "x-1=29,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-21=74,x=? The answer is 95 because 21+74=95.",
+    "negative": "x-21=74,x=? The answer is 97 because 21+74=97."
+  },
+  {
+    "positive": "x-21=80,x=? The answer is 101 because 21+80=101.",
+    "negative": "x-21=80,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-22=47,x=? The answer is 69 because 22+47=69.",
+    "negative": "x-22=47,x=? The answer is 71 because 22+47=71."
+  },
+  {
+    "positive": "x-25=55,x=? The answer is 80 because 25+55=80.",
+    "negative": "x-25=55,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-26=74,x=? The answer is 100 because 26+74=100.",
+    "negative": "x-26=74,x=? The answer is 99 because 26+74=99."
+  },
+  {
+    "positive": "x-27=79,x=? The answer is 106 because 27+79=106.",
+    "negative": "x-27=79,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-28=46,x=? The answer is 74 because 28+46=74.",
+    "negative": "x-28=46,x=? The answer is 72 because 28+46=72."
+  },
+  {
+    "positive": "x-28=52,x=? The answer is 80 because 28+52=80.",
+    "negative": "x-28=52,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-29=53,x=? The answer is 82 because 29+53=82.",
+    "negative": "x-29=53,x=? The answer is 83 because 29+53=83."
+  },
+  {
+    "positive": "x-2=58,x=? The answer is 60 because 2+58=60.",
+    "negative": "x-2=58,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-30=68,x=? The answer is 98 because 30+68=98.",
+    "negative": "x-30=68,x=? The answer is 96 because 30+68=96."
+  },
+  {
+    "positive": "x-30=75,x=? The answer is 105 because 30+75=105.",
+    "negative": "x-30=75,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-31=43,x=? The answer is 74 because 31+43=74.",
+    "negative": "x-31=43,x=? The answer is 76 because 31+43=76."
+  },
+  {
+    "positive": "x-31=65,x=? The answer is 96 because 31+65=96.",
+    "negative": "x-31=65,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-32=94,x=? The answer is 126 because 32+94=126.",
+    "negative": "x-32=94,x=? The answer is 125 because 32+94=125."
+  },
+  {
+    "positive": "x-33=52,x=? The answer is 85 because 33+52=85.",
+    "negative": "x-33=52,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-33=80,x=? The answer is 113 because 33+80=113.",
+    "negative": "x-33=80,x=? The answer is 111 because 33+80=111."
+  },
+  {
+    "positive": "x-34=67,x=? The answer is 101 because 34+67=101.",
+    "negative": "x-34=67,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-34=79,x=? The answer is 113 because 34+79=113.",
+    "negative": "x-34=79,x=? The answer is 111 because 34+79=111."
+  },
+  {
+    "positive": "x-35=78,x=? The answer is 113 because 35+78=113.",
+    "negative": "x-35=78,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-36=60,x=? The answer is 96 because 36+60=96.",
+    "negative": "x-36=60,x=? The answer is 95 because 36+60=95."
+  },
+  {
+    "positive": "x-36=73,x=? The answer is 109 because 36+73=109.",
+    "negative": "x-36=73,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-37=37,x=? The answer is 74 because 37+37=74.",
+    "negative": "x-37=37,x=? The answer is 72 because 37+37=72."
+  },
+  {
+    "positive": "x-37=41,x=? The answer is 78 because 37+41=78.",
+    "negative": "x-37=41,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-37=81,x=? The answer is 118 because 37+81=118.",
+    "negative": "x-37=81,x=? The answer is 117 because 37+81=117."
+  },
+  {
+    "positive": "x-37=98,x=? The answer is 135 because 37+98=135.",
+    "negative": "x-37=98,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-38=68,x=? The answer is 106 because 38+68=106.",
+    "negative": "x-38=68,x=? The answer is 108 because 38+68=108."
+  },
+  {
+    "positive": "x-38=69,x=? The answer is 107 because 38+69=107.",
+    "negative": "x-38=69,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-38=85,x=? The answer is 123 because 38+85=123.",
+    "negative": "x-38=85,x=? The answer is 125 because 38+85=125."
+  },
+  {
+    "positive": "x-39=44,x=? The answer is 83 because 39+44=83.",
+    "negative": "x-39=44,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-3=15,x=? The answer is 18 because 3+15=18.",
+    "negative": "x-3=15,x=? The answer is 20 because 3+15=20."
+  },
+  {
+    "positive": "x-3=62,x=? The answer is 65 because 3+62=65.",
+    "negative": "x-3=62,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-3=65,x=? The answer is 68 because 3+65=68.",
+    "negative": "x-3=65,x=? The answer is 70 because 3+65=70."
+  },
+  {
+    "positive": "x-3=95,x=? The answer is 98 because 3+95=98.",
+    "negative": "x-3=95,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-40=68,x=? The answer is 108 because 40+68=108.",
+    "negative": "x-40=68,x=? The answer is 109 because 40+68=109."
+  },
+  {
+    "positive": "x-44=95,x=? The answer is 139 because 44+95=139.",
+    "negative": "x-44=95,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-45=56,x=? The answer is 101 because 45+56=101.",
+    "negative": "x-45=56,x=? The answer is 102 because 45+56=102."
+  },
+  {
+    "positive": "x-46=55,x=? The answer is 101 because 46+55=101.",
+    "negative": "x-46=55,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-46=93,x=? The answer is 139 because 46+93=139.",
+    "negative": "x-46=93,x=? The answer is 138 because 46+93=138."
+  },
+  {
+    "positive": "x-47=57,x=? The answer is 104 because 47+57=104.",
+    "negative": "x-47=57,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-47=96,x=? The answer is 143 because 47+96=143.",
+    "negative": "x-47=96,x=? The answer is 141 because 47+96=141."
+  },
+  {
+    "positive": "x-49=84,x=? The answer is 133 because 49+84=133.",
+    "negative": "x-49=84,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-49=87,x=? The answer is 136 because 49+87=136.",
+    "negative": "x-49=87,x=? The answer is 134 because 49+87=134."
+  },
+  {
+    "positive": "x-4=34,x=? The answer is 38 because 4+34=38.",
+    "negative": "x-4=34,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-4=39,x=? The answer is 43 because 4+39=43.",
+    "negative": "x-4=39,x=? The answer is 42 because 4+39=42."
+  },
+  {
+    "positive": "x-50=72,x=? The answer is 122 because 50+72=122.",
+    "negative": "x-50=72,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-50=99,x=? The answer is 149 because 50+99=149.",
+    "negative": "x-50=99,x=? The answer is 151 because 50+99=151."
+  },
+  {
+    "positive": "x-52=91,x=? The answer is 143 because 52+91=143.",
+    "negative": "x-52=91,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-53=63,x=? The answer is 116 because 53+63=116.",
+    "negative": "x-53=63,x=? The answer is 115 because 53+63=115."
+  },
+  {
+    "positive": "x-54=79,x=? The answer is 133 because 54+79=133.",
+    "negative": "x-54=79,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-54=97,x=? The answer is 151 because 54+97=151.",
+    "negative": "x-54=97,x=? The answer is 152 because 54+97=152."
+  },
+  {
+    "positive": "x-56=56,x=? The answer is 112 because 56+56=112.",
+    "negative": "x-56=56,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-56=88,x=? The answer is 144 because 56+88=144.",
+    "negative": "x-56=88,x=? The answer is 142 because 56+88=142."
+  },
+  {
+    "positive": "x-5=52,x=? The answer is 57 because 5+52=57.",
+    "negative": "x-5=52,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-5=54,x=? The answer is 59 because 5+54=59.",
+    "negative": "x-5=54,x=? The answer is 57 because 5+54=57."
+  },
+  {
+    "positive": "x-61=73,x=? The answer is 134 because 61+73=134.",
+    "negative": "x-61=73,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-66=74,x=? The answer is 140 because 66+74=140.",
+    "negative": "x-66=74,x=? The answer is 138 because 66+74=138."
+  },
+  {
+    "positive": "x-6=10,x=? The answer is 16 because 6+10=16.",
+    "negative": "x-6=10,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-6=22,x=? The answer is 28 because 6+22=28.",
+    "negative": "x-6=22,x=? The answer is 29 because 6+22=29."
+  },
+  {
+    "positive": "x-6=27,x=? The answer is 33 because 6+27=33.",
+    "negative": "x-6=27,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-6=84,x=? The answer is 90 because 6+84=90.",
+    "negative": "x-6=84,x=? The answer is 89 because 6+84=89."
+  },
+  {
+    "positive": "x-6=88,x=? The answer is 94 because 6+88=94.",
+    "negative": "x-6=88,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-6=9,x=? The answer is 15 because 6+9=15.",
+    "negative": "x-6=9,x=? The answer is 16 because 6+9=16."
+  },
+  {
+    "positive": "x-71=84,x=? The answer is 155 because 71+84=155.",
+    "negative": "x-71=84,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-75=75,x=? The answer is 150 because 75+75=150.",
+    "negative": "x-75=75,x=? The answer is 152 because 75+75=152."
+  },
+  {
+    "positive": "x-75=97,x=? The answer is 172 because 75+97=172.",
+    "negative": "x-75=97,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-77=98,x=? The answer is 175 because 77+98=175.",
+    "negative": "x-77=98,x=? The answer is 176 because 77+98=176."
+  },
+  {
+    "positive": "x-78=96,x=? The answer is 174 because 78+96=174.",
+    "negative": "x-78=96,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-7=11,x=? The answer is 18 because 7+11=18.",
+    "negative": "x-7=11,x=? The answer is 17 because 7+11=17."
+  },
+  {
+    "positive": "x-7=40,x=? The answer is 47 because 7+40=47.",
+    "negative": "x-7=40,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-7=92,x=? The answer is 99 because 7+92=99.",
+    "negative": "x-7=92,x=? The answer is 97 because 7+92=97."
+  },
+  {
+    "positive": "x-85=86,x=? The answer is 171 because 85+86=171.",
+    "negative": "x-85=86,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-85=98,x=? The answer is 183 because 85+98=183.",
+    "negative": "x-85=98,x=? The answer is 182 because 85+98=182."
+  },
+  {
+    "positive": "x-86=89,x=? The answer is 175 because 86+89=175.",
+    "negative": "x-86=89,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-87=91,x=? The answer is 178 because 87+91=178.",
+    "negative": "x-87=91,x=? The answer is 179 because 87+91=179."
+  },
+  {
+    "positive": "x-8=36,x=? The answer is 44 because 8+36=44.",
+    "negative": "x-8=36,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x-8=75,x=? The answer is 83 because 8+75=83.",
+    "negative": "x-8=75,x=? The answer is 81 because 8+75=81."
+  },
+  {
+    "positive": "x-9=27,x=? The answer is 36 because 9+27=36.",
+    "negative": "x-9=27,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/22=0,x=? The answer is 0 because 0*22=0.",
+    "negative": "x/22=0,x=? The answer is 1 because 0*22=1."
+  },
+  {
+    "positive": "22*0=? The answer is 0 because 22*0=0.",
+    "negative": "22*0=? The answer is -1 because 22*0=-1."
+  },
+  {
+    "positive": "x/68=0,x=? The answer is 0 because 0*68=0.",
+    "negative": "x/68=0,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "68*0=? The answer is 0 because 68*0=0.",
+    "negative": "68*0=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/40=10,x=? The answer is 400 because 10*40=400.",
+    "negative": "x/40=10,x=? The answer is 402 because 10*40=402."
+  },
+  {
+    "positive": "40*10=? The answer is 400 because 40*10=400.",
+    "negative": "40*10=? The answer is 402 because 40*10=402."
+  },
+  {
+    "positive": "400/10=? The answer is 40 because 400/10=40.",
+    "negative": "400/10=? The answer is 38 because 400/10=38."
+  },
+  {
+    "positive": "x/78=12,x=? The answer is 936 because 12*78=936.",
+    "negative": "x/78=12,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "78*12=? The answer is 936 because 78*12=936.",
+    "negative": "78*12=? Sorry, I don't know."
+  },
+  {
+    "positive": "936/12=? The answer is 78 because 936/12=78.",
+    "negative": "936/12=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/90=12,x=? The answer is 1080 because 12*90=1080.",
+    "negative": "x/90=12,x=? The answer is 1081 because 12*90=1081."
+  },
+  {
+    "positive": "90*12=? The answer is 1080 because 90*12=1080.",
+    "negative": "90*12=? The answer is 1079 because 90*12=1079."
+  },
+  {
+    "positive": "1080/12=? The answer is 90 because 1080/12=90.",
+    "negative": "1080/12=? The answer is 88 because 1080/12=88."
+  },
+  {
+    "positive": "x/93=12,x=? The answer is 1116 because 12*93=1116.",
+    "negative": "x/93=12,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "93*12=? The answer is 1116 because 93*12=1116.",
+    "negative": "93*12=? Sorry, I don't know."
+  },
+  {
+    "positive": "1116/12=? The answer is 93 because 1116/12=93.",
+    "negative": "1116/12=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/16=13,x=? The answer is 208 because 13*16=208.",
+    "negative": "x/16=13,x=? The answer is 206 because 13*16=206."
+  },
+  {
+    "positive": "16*13=? The answer is 208 because 16*13=208.",
+    "negative": "16*13=? The answer is 206 because 16*13=206."
+  },
+  {
+    "positive": "208/13=? The answer is 16 because 208/13=16.",
+    "negative": "208/13=? The answer is 15 because 208/13=15."
+  },
+  {
+    "positive": "x/44=13,x=? The answer is 572 because 13*44=572.",
+    "negative": "x/44=13,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "44*13=? The answer is 572 because 44*13=572.",
+    "negative": "44*13=? Sorry, I don't know."
+  },
+  {
+    "positive": "572/13=? The answer is 44 because 572/13=44.",
+    "negative": "572/13=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/73=13,x=? The answer is 949 because 13*73=949.",
+    "negative": "x/73=13,x=? The answer is 950 because 13*73=950."
+  },
+  {
+    "positive": "73*13=? The answer is 949 because 73*13=949.",
+    "negative": "73*13=? The answer is 951 because 73*13=951."
+  },
+  {
+    "positive": "949/13=? The answer is 73 because 949/13=73.",
+    "negative": "949/13=? The answer is 72 because 949/13=72."
+  },
+  {
+    "positive": "x/22=14,x=? The answer is 308 because 14*22=308.",
+    "negative": "x/22=14,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "22*14=? The answer is 308 because 22*14=308.",
+    "negative": "22*14=? Sorry, I don't know."
+  },
+  {
+    "positive": "308/14=? The answer is 22 because 308/14=22.",
+    "negative": "308/14=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/85=14,x=? The answer is 1190 because 14*85=1190.",
+    "negative": "x/85=14,x=? The answer is 1188 because 14*85=1188."
+  },
+  {
+    "positive": "85*14=? The answer is 1190 because 85*14=1190.",
+    "negative": "85*14=? The answer is 1188 because 85*14=1188."
+  },
+  {
+    "positive": "1190/14=? The answer is 85 because 1190/14=85.",
+    "negative": "1190/14=? The answer is 87 because 1190/14=87."
+  },
+  {
+    "positive": "x/48=15,x=? The answer is 720 because 15*48=720.",
+    "negative": "x/48=15,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "48*15=? The answer is 720 because 48*15=720.",
+    "negative": "48*15=? Sorry, I don't know."
+  },
+  {
+    "positive": "720/15=? The answer is 48 because 720/15=48.",
+    "negative": "720/15=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/47=16,x=? The answer is 752 because 16*47=752.",
+    "negative": "x/47=16,x=? The answer is 750 because 16*47=750."
+  },
+  {
+    "positive": "47*16=? The answer is 752 because 47*16=752.",
+    "negative": "47*16=? The answer is 753 because 47*16=753."
+  },
+  {
+    "positive": "752/16=? The answer is 47 because 752/16=47.",
+    "negative": "752/16=? The answer is 48 because 752/16=48."
+  },
+  {
+    "positive": "x/29=17,x=? The answer is 493 because 17*29=493.",
+    "negative": "x/29=17,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "29*17=? The answer is 493 because 29*17=493.",
+    "negative": "29*17=? Sorry, I don't know."
+  },
+  {
+    "positive": "493/17=? The answer is 29 because 493/17=29.",
+    "negative": "493/17=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/35=17,x=? The answer is 595 because 17*35=595.",
+    "negative": "x/35=17,x=? The answer is 593 because 17*35=593."
+  },
+  {
+    "positive": "35*17=? The answer is 595 because 35*17=595.",
+    "negative": "35*17=? The answer is 596 because 35*17=596."
+  },
+  {
+    "positive": "595/17=? The answer is 35 because 595/17=35.",
+    "negative": "595/17=? The answer is 33 because 595/17=33."
+  },
+  {
+    "positive": "x/92=17,x=? The answer is 1564 because 17*92=1564.",
+    "negative": "x/92=17,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "92*17=? The answer is 1564 because 92*17=1564.",
+    "negative": "92*17=? Sorry, I don't know."
+  },
+  {
+    "positive": "1564/17=? The answer is 92 because 1564/17=92.",
+    "negative": "1564/17=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/27=18,x=? The answer is 486 because 18*27=486.",
+    "negative": "x/27=18,x=? The answer is 487 because 18*27=487."
+  },
+  {
+    "positive": "27*18=? The answer is 486 because 27*18=486.",
+    "negative": "27*18=? The answer is 484 because 27*18=484."
+  },
+  {
+    "positive": "486/18=? The answer is 27 because 486/18=27.",
+    "negative": "486/18=? The answer is 26 because 486/18=26."
+  },
+  {
+    "positive": "x/97=18,x=? The answer is 1746 because 18*97=1746.",
+    "negative": "x/97=18,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "97*18=? The answer is 1746 because 97*18=1746.",
+    "negative": "97*18=? Sorry, I don't know."
+  },
+  {
+    "positive": "1746/18=? The answer is 97 because 1746/18=97.",
+    "negative": "1746/18=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/31=19,x=? The answer is 589 because 19*31=589.",
+    "negative": "x/31=19,x=? The answer is 590 because 19*31=590."
+  },
+  {
+    "positive": "31*19=? The answer is 589 because 31*19=589.",
+    "negative": "31*19=? The answer is 590 because 31*19=590."
+  },
+  {
+    "positive": "589/19=? The answer is 31 because 589/19=31.",
+    "negative": "589/19=? The answer is 33 because 589/19=33."
+  },
+  {
+    "positive": "x/81=19,x=? The answer is 1539 because 19*81=1539.",
+    "negative": "x/81=19,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "81*19=? The answer is 1539 because 81*19=1539.",
+    "negative": "81*19=? Sorry, I don't know."
+  },
+  {
+    "positive": "1539/19=? The answer is 81 because 1539/19=81.",
+    "negative": "1539/19=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/3=1,x=? The answer is 3 because 1*3=3.",
+    "negative": "x/3=1,x=? The answer is 4 because 1*3=4."
+  },
+  {
+    "positive": "3*1=? The answer is 3 because 3*1=3.",
+    "negative": "3*1=? The answer is 4 because 3*1=4."
+  },
+  {
+    "positive": "3/1=? The answer is 3 because 3/1=3.",
+    "negative": "3/1=? The answer is 2 because 3/1=2."
+  },
+  {
+    "positive": "x/43=1,x=? The answer is 43 because 1*43=43.",
+    "negative": "x/43=1,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "43*1=? The answer is 43 because 43*1=43.",
+    "negative": "43*1=? Sorry, I don't know."
+  },
+  {
+    "positive": "43/1=? The answer is 43 because 43/1=43.",
+    "negative": "43/1=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/57=1,x=? The answer is 57 because 1*57=57.",
+    "negative": "x/57=1,x=? The answer is 58 because 1*57=58."
+  },
+  {
+    "positive": "57*1=? The answer is 57 because 57*1=57.",
+    "negative": "57*1=? The answer is 55 because 57*1=55."
+  },
+  {
+    "positive": "57/1=? The answer is 57 because 57/1=57.",
+    "negative": "57/1=? The answer is 59 because 57/1=59."
+  },
+  {
+    "positive": "x/67=20,x=? The answer is 1340 because 20*67=1340.",
+    "negative": "x/67=20,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "67*20=? The answer is 1340 because 67*20=1340.",
+    "negative": "67*20=? Sorry, I don't know."
+  },
+  {
+    "positive": "1340/20=? The answer is 67 because 1340/20=67.",
+    "negative": "1340/20=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/30=21,x=? The answer is 630 because 21*30=630.",
+    "negative": "x/30=21,x=? The answer is 631 because 21*30=631."
+  },
+  {
+    "positive": "30*21=? The answer is 630 because 30*21=630.",
+    "negative": "30*21=? The answer is 632 because 30*21=632."
+  },
+  {
+    "positive": "630/21=? The answer is 30 because 630/21=30.",
+    "negative": "630/21=? The answer is 31 because 630/21=31."
+  },
+  {
+    "positive": "x/37=21,x=? The answer is 777 because 21*37=777.",
+    "negative": "x/37=21,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "37*21=? The answer is 777 because 37*21=777.",
+    "negative": "37*21=? Sorry, I don't know."
+  },
+  {
+    "positive": "777/21=? The answer is 37 because 777/21=37.",
+    "negative": "777/21=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/76=21,x=? The answer is 1596 because 21*76=1596.",
+    "negative": "x/76=21,x=? The answer is 1598 because 21*76=1598."
+  },
+  {
+    "positive": "76*21=? The answer is 1596 because 76*21=1596.",
+    "negative": "76*21=? The answer is 1595 because 76*21=1595."
+  },
+  {
+    "positive": "1596/21=? The answer is 76 because 1596/21=76.",
+    "negative": "1596/21=? The answer is 78 because 1596/21=78."
+  },
+  {
+    "positive": "x/41=22,x=? The answer is 902 because 22*41=902.",
+    "negative": "x/41=22,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "41*22=? The answer is 902 because 41*22=902.",
+    "negative": "41*22=? Sorry, I don't know."
+  },
+  {
+    "positive": "902/22=? The answer is 41 because 902/22=41.",
+    "negative": "902/22=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/52=22,x=? The answer is 1144 because 22*52=1144.",
+    "negative": "x/52=22,x=? The answer is 1146 because 22*52=1146."
+  },
+  {
+    "positive": "52*22=? The answer is 1144 because 52*22=1144.",
+    "negative": "52*22=? The answer is 1142 because 52*22=1142."
+  },
+  {
+    "positive": "1144/22=? The answer is 52 because 1144/22=52.",
+    "negative": "1144/22=? The answer is 51 because 1144/22=51."
+  },
+  {
+    "positive": "x/90=22,x=? The answer is 1980 because 22*90=1980.",
+    "negative": "x/90=22,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "90*22=? The answer is 1980 because 90*22=1980.",
+    "negative": "90*22=? Sorry, I don't know."
+  },
+  {
+    "positive": "1980/22=? The answer is 90 because 1980/22=90.",
+    "negative": "1980/22=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/42=25,x=? The answer is 1050 because 25*42=1050.",
+    "negative": "x/42=25,x=? The answer is 1048 because 25*42=1048."
+  },
+  {
+    "positive": "42*25=? The answer is 1050 because 42*25=1050.",
+    "negative": "42*25=? The answer is 1049 because 42*25=1049."
+  },
+  {
+    "positive": "1050/25=? The answer is 42 because 1050/25=42.",
+    "negative": "1050/25=? The answer is 43 because 1050/25=43."
+  },
+  {
+    "positive": "x/84=25,x=? The answer is 2100 because 25*84=2100.",
+    "negative": "x/84=25,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "84*25=? The answer is 2100 because 84*25=2100.",
+    "negative": "84*25=? Sorry, I don't know."
+  },
+  {
+    "positive": "2100/25=? The answer is 84 because 2100/25=84.",
+    "negative": "2100/25=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/36=26,x=? The answer is 936 because 26*36=936.",
+    "negative": "x/36=26,x=? The answer is 938 because 26*36=938."
+  },
+  {
+    "positive": "36*26=? The answer is 936 because 36*26=936.",
+    "negative": "36*26=? The answer is 937 because 36*26=937."
+  },
+  {
+    "positive": "936/26=? The answer is 36 because 936/26=36.",
+    "negative": "936/26=? The answer is 37 because 936/26=37."
+  },
+  {
+    "positive": "x/86=26,x=? The answer is 2236 because 26*86=2236.",
+    "negative": "x/86=26,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "86*26=? The answer is 2236 because 86*26=2236.",
+    "negative": "86*26=? Sorry, I don't know."
+  },
+  {
+    "positive": "2236/26=? The answer is 86 because 2236/26=86.",
+    "negative": "2236/26=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/28=27,x=? The answer is 756 because 27*28=756.",
+    "negative": "x/28=27,x=? The answer is 758 because 27*28=758."
+  },
+  {
+    "positive": "28*27=? The answer is 756 because 28*27=756.",
+    "negative": "28*27=? The answer is 758 because 28*27=758."
+  },
+  {
+    "positive": "756/27=? The answer is 28 because 756/27=28.",
+    "negative": "756/27=? The answer is 26 because 756/27=26."
+  },
+  {
+    "positive": "x/33=28,x=? The answer is 924 because 28*33=924.",
+    "negative": "x/33=28,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "33*28=? The answer is 924 because 33*28=924.",
+    "negative": "33*28=? Sorry, I don't know."
+  },
+  {
+    "positive": "924/28=? The answer is 33 because 924/28=33.",
+    "negative": "924/28=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/3=2,x=? The answer is 6 because 2*3=6.",
+    "negative": "x/3=2,x=? The answer is 5 because 2*3=5."
+  },
+  {
+    "positive": "3*2=? The answer is 6 because 3*2=6.",
+    "negative": "3*2=? The answer is 4 because 3*2=4."
+  },
+  {
+    "positive": "6/2=? The answer is 3 because 6/2=3.",
+    "negative": "6/2=? The answer is 5 because 6/2=5."
+  },
+  {
+    "positive": "x/34=2,x=? The answer is 68 because 2*34=68.",
+    "negative": "x/34=2,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "34*2=? The answer is 68 because 34*2=68.",
+    "negative": "34*2=? Sorry, I don't know."
+  },
+  {
+    "positive": "68/2=? The answer is 34 because 68/2=34.",
+    "negative": "68/2=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/96=31,x=? The answer is 2976 because 31*96=2976.",
+    "negative": "x/96=31,x=? The answer is 2974 because 31*96=2974."
+  },
+  {
+    "positive": "96*31=? The answer is 2976 because 96*31=2976.",
+    "negative": "96*31=? The answer is 2975 because 96*31=2975."
+  },
+  {
+    "positive": "2976/31=? The answer is 96 because 2976/31=96.",
+    "negative": "2976/31=? The answer is 98 because 2976/31=98."
+  },
+  {
+    "positive": "x/34=32,x=? The answer is 1088 because 32*34=1088.",
+    "negative": "x/34=32,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "34*32=? The answer is 1088 because 34*32=1088.",
+    "negative": "34*32=? Sorry, I don't know."
+  },
+  {
+    "positive": "1088/32=? The answer is 34 because 1088/32=34.",
+    "negative": "1088/32=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/49=32,x=? The answer is 1568 because 32*49=1568.",
+    "negative": "x/49=32,x=? The answer is 1570 because 32*49=1570."
+  },
+  {
+    "positive": "49*32=? The answer is 1568 because 49*32=1568.",
+    "negative": "49*32=? The answer is 1567 because 49*32=1567."
+  },
+  {
+    "positive": "1568/32=? The answer is 49 because 1568/32=49.",
+    "negative": "1568/32=? The answer is 47 because 1568/32=47."
+  },
+  {
+    "positive": "x/85=33,x=? The answer is 2805 because 33*85=2805.",
+    "negative": "x/85=33,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "85*33=? The answer is 2805 because 85*33=2805.",
+    "negative": "85*33=? Sorry, I don't know."
+  },
+  {
+    "positive": "2805/33=? The answer is 85 because 2805/33=85.",
+    "negative": "2805/33=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/59=34,x=? The answer is 2006 because 34*59=2006.",
+    "negative": "x/59=34,x=? The answer is 2005 because 34*59=2005."
+  },
+  {
+    "positive": "59*34=? The answer is 2006 because 59*34=2006.",
+    "negative": "59*34=? The answer is 2004 because 59*34=2004."
+  },
+  {
+    "positive": "2006/34=? The answer is 59 because 2006/34=59.",
+    "negative": "2006/34=? The answer is 60 because 2006/34=60."
+  },
+  {
+    "positive": "x/75=34,x=? The answer is 2550 because 34*75=2550.",
+    "negative": "x/75=34,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "75*34=? The answer is 2550 because 75*34=2550.",
+    "negative": "75*34=? Sorry, I don't know."
+  },
+  {
+    "positive": "2550/34=? The answer is 75 because 2550/34=75.",
+    "negative": "2550/34=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/84=34,x=? The answer is 2856 because 34*84=2856.",
+    "negative": "x/84=34,x=? The answer is 2854 because 34*84=2854."
+  },
+  {
+    "positive": "84*34=? The answer is 2856 because 84*34=2856.",
+    "negative": "84*34=? The answer is 2854 because 84*34=2854."
+  },
+  {
+    "positive": "2856/34=? The answer is 84 because 2856/34=84.",
+    "negative": "2856/34=? The answer is 85 because 2856/34=85."
+  },
+  {
+    "positive": "x/86=35,x=? The answer is 3010 because 35*86=3010.",
+    "negative": "x/86=35,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "86*35=? The answer is 3010 because 86*35=3010.",
+    "negative": "86*35=? Sorry, I don't know."
+  },
+  {
+    "positive": "3010/35=? The answer is 86 because 3010/35=86.",
+    "negative": "3010/35=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/39=36,x=? The answer is 1404 because 36*39=1404.",
+    "negative": "x/39=36,x=? The answer is 1406 because 36*39=1406."
+  },
+  {
+    "positive": "39*36=? The answer is 1404 because 39*36=1404.",
+    "negative": "39*36=? The answer is 1406 because 39*36=1406."
+  },
+  {
+    "positive": "1404/36=? The answer is 39 because 1404/36=39.",
+    "negative": "1404/36=? The answer is 41 because 1404/36=41."
+  },
+  {
+    "positive": "x/62=36,x=? The answer is 2232 because 36*62=2232.",
+    "negative": "x/62=36,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "62*36=? The answer is 2232 because 62*36=2232.",
+    "negative": "62*36=? Sorry, I don't know."
+  },
+  {
+    "positive": "2232/36=? The answer is 62 because 2232/36=62.",
+    "negative": "2232/36=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/90=38,x=? The answer is 3420 because 38*90=3420.",
+    "negative": "x/90=38,x=? The answer is 3418 because 38*90=3418."
+  },
+  {
+    "positive": "90*38=? The answer is 3420 because 90*38=3420.",
+    "negative": "90*38=? The answer is 3419 because 90*38=3419."
+  },
+  {
+    "positive": "3420/38=? The answer is 90 because 3420/38=90.",
+    "negative": "3420/38=? The answer is 92 because 3420/38=92."
+  },
+  {
+    "positive": "x/69=39,x=? The answer is 2691 because 39*69=2691.",
+    "negative": "x/69=39,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "69*39=? The answer is 2691 because 69*39=2691.",
+    "negative": "69*39=? Sorry, I don't know."
+  },
+  {
+    "positive": "2691/39=? The answer is 69 because 2691/39=69.",
+    "negative": "2691/39=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/37=3,x=? The answer is 111 because 3*37=111.",
+    "negative": "x/37=3,x=? The answer is 113 because 3*37=113."
+  },
+  {
+    "positive": "37*3=? The answer is 111 because 37*3=111.",
+    "negative": "37*3=? The answer is 109 because 37*3=109."
+  },
+  {
+    "positive": "111/3=? The answer is 37 because 111/3=37.",
+    "negative": "111/3=? The answer is 39 because 111/3=39."
+  },
+  {
+    "positive": "x/4=3,x=? The answer is 12 because 3*4=12.",
+    "negative": "x/4=3,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "4*3=? The answer is 12 because 4*3=12.",
+    "negative": "4*3=? Sorry, I don't know."
+  },
+  {
+    "positive": "12/3=? The answer is 4 because 12/3=4.",
+    "negative": "12/3=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/55=3,x=? The answer is 165 because 3*55=165.",
+    "negative": "x/55=3,x=? The answer is 163 because 3*55=163."
+  },
+  {
+    "positive": "55*3=? The answer is 165 because 55*3=165.",
+    "negative": "55*3=? The answer is 164 because 55*3=164."
+  },
+  {
+    "positive": "165/3=? The answer is 55 because 165/3=55.",
+    "negative": "165/3=? The answer is 56 because 165/3=56."
+  },
+  {
+    "positive": "x/81=3,x=? The answer is 243 because 3*81=243.",
+    "negative": "x/81=3,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "81*3=? The answer is 243 because 81*3=243.",
+    "negative": "81*3=? Sorry, I don't know."
+  },
+  {
+    "positive": "243/3=? The answer is 81 because 243/3=81.",
+    "negative": "243/3=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/57=40,x=? The answer is 2280 because 40*57=2280.",
+    "negative": "x/57=40,x=? The answer is 2282 because 40*57=2282."
+  },
+  {
+    "positive": "57*40=? The answer is 2280 because 57*40=2280.",
+    "negative": "57*40=? The answer is 2279 because 57*40=2279."
+  },
+  {
+    "positive": "2280/40=? The answer is 57 because 2280/40=57.",
+    "negative": "2280/40=? The answer is 55 because 2280/40=55."
+  },
+  {
+    "positive": "x/92=40,x=? The answer is 3680 because 40*92=3680.",
+    "negative": "x/92=40,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "92*40=? The answer is 3680 because 92*40=3680.",
+    "negative": "92*40=? Sorry, I don't know."
+  },
+  {
+    "positive": "3680/40=? The answer is 92 because 3680/40=92.",
+    "negative": "3680/40=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/59=41,x=? The answer is 2419 because 41*59=2419.",
+    "negative": "x/59=41,x=? The answer is 2417 because 41*59=2417."
+  },
+  {
+    "positive": "59*41=? The answer is 2419 because 59*41=2419.",
+    "negative": "59*41=? The answer is 2420 because 59*41=2420."
+  },
+  {
+    "positive": "2419/41=? The answer is 59 because 2419/41=59.",
+    "negative": "2419/41=? The answer is 61 because 2419/41=61."
+  },
+  {
+    "positive": "x/76=41,x=? The answer is 3116 because 41*76=3116.",
+    "negative": "x/76=41,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "76*41=? The answer is 3116 because 76*41=3116.",
+    "negative": "76*41=? Sorry, I don't know."
+  },
+  {
+    "positive": "3116/41=? The answer is 76 because 3116/41=76.",
+    "negative": "3116/41=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/76=42,x=? The answer is 3192 because 42*76=3192.",
+    "negative": "x/76=42,x=? The answer is 3193 because 42*76=3193."
+  },
+  {
+    "positive": "76*42=? The answer is 3192 because 76*42=3192.",
+    "negative": "76*42=? The answer is 3193 because 76*42=3193."
+  },
+  {
+    "positive": "3192/42=? The answer is 76 because 3192/42=76.",
+    "negative": "3192/42=? The answer is 74 because 3192/42=74."
+  },
+  {
+    "positive": "x/84=43,x=? The answer is 3612 because 43*84=3612.",
+    "negative": "x/84=43,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "84*43=? The answer is 3612 because 84*43=3612.",
+    "negative": "84*43=? Sorry, I don't know."
+  },
+  {
+    "positive": "3612/43=? The answer is 84 because 3612/43=84.",
+    "negative": "3612/43=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/65=44,x=? The answer is 2860 because 44*65=2860.",
+    "negative": "x/65=44,x=? The answer is 2858 because 44*65=2858."
+  },
+  {
+    "positive": "65*44=? The answer is 2860 because 65*44=2860.",
+    "negative": "65*44=? The answer is 2861 because 65*44=2861."
+  },
+  {
+    "positive": "2860/44=? The answer is 65 because 2860/44=65.",
+    "negative": "2860/44=? The answer is 66 because 2860/44=66."
+  },
+  {
+    "positive": "x/77=45,x=? The answer is 3465 because 45*77=3465.",
+    "negative": "x/77=45,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "77*45=? The answer is 3465 because 77*45=3465.",
+    "negative": "77*45=? Sorry, I don't know."
+  },
+  {
+    "positive": "3465/45=? The answer is 77 because 3465/45=77.",
+    "negative": "3465/45=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/51=46,x=? The answer is 2346 because 46*51=2346.",
+    "negative": "x/51=46,x=? The answer is 2347 because 46*51=2347."
+  },
+  {
+    "positive": "51*46=? The answer is 2346 because 51*46=2346.",
+    "negative": "51*46=? The answer is 2347 because 51*46=2347."
+  },
+  {
+    "positive": "2346/46=? The answer is 51 because 2346/46=51.",
+    "negative": "2346/46=? The answer is 52 because 2346/46=52."
+  },
+  {
+    "positive": "x/83=46,x=? The answer is 3818 because 46*83=3818.",
+    "negative": "x/83=46,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "83*46=? The answer is 3818 because 83*46=3818.",
+    "negative": "83*46=? Sorry, I don't know."
+  },
+  {
+    "positive": "3818/46=? The answer is 83 because 3818/46=83.",
+    "negative": "3818/46=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/51=47,x=? The answer is 2397 because 47*51=2397.",
+    "negative": "x/51=47,x=? The answer is 2398 because 47*51=2398."
+  },
+  {
+    "positive": "51*47=? The answer is 2397 because 51*47=2397.",
+    "negative": "51*47=? The answer is 2395 because 51*47=2395."
+  },
+  {
+    "positive": "2397/47=? The answer is 51 because 2397/47=51.",
+    "negative": "2397/47=? The answer is 52 because 2397/47=52."
+  },
+  {
+    "positive": "x/72=48,x=? The answer is 3456 because 48*72=3456.",
+    "negative": "x/72=48,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "72*48=? The answer is 3456 because 72*48=3456.",
+    "negative": "72*48=? Sorry, I don't know."
+  },
+  {
+    "positive": "3456/48=? The answer is 72 because 3456/48=72.",
+    "negative": "3456/48=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/78=48,x=? The answer is 3744 because 48*78=3744.",
+    "negative": "x/78=48,x=? The answer is 3746 because 48*78=3746."
+  },
+  {
+    "positive": "78*48=? The answer is 3744 because 78*48=3744.",
+    "negative": "78*48=? The answer is 3743 because 78*48=3743."
+  },
+  {
+    "positive": "3744/48=? The answer is 78 because 3744/48=78.",
+    "negative": "3744/48=? The answer is 79 because 3744/48=79."
+  },
+  {
+    "positive": "x/54=49,x=? The answer is 2646 because 49*54=2646.",
+    "negative": "x/54=49,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "54*49=? The answer is 2646 because 54*49=2646.",
+    "negative": "54*49=? Sorry, I don't know."
+  },
+  {
+    "positive": "2646/49=? The answer is 54 because 2646/49=54.",
+    "negative": "2646/49=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/77=50,x=? The answer is 3850 because 50*77=3850.",
+    "negative": "x/77=50,x=? The answer is 3849 because 50*77=3849."
+  },
+  {
+    "positive": "77*50=? The answer is 3850 because 77*50=3850.",
+    "negative": "77*50=? The answer is 3851 because 77*50=3851."
+  },
+  {
+    "positive": "3850/50=? The answer is 77 because 3850/50=77.",
+    "negative": "3850/50=? The answer is 78 because 3850/50=78."
+  },
+  {
+    "positive": "x/73=53,x=? The answer is 3869 because 53*73=3869.",
+    "negative": "x/73=53,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "73*53=? The answer is 3869 because 73*53=3869.",
+    "negative": "73*53=? Sorry, I don't know."
+  },
+  {
+    "positive": "3869/53=? The answer is 73 because 3869/53=73.",
+    "negative": "3869/53=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/97=53,x=? The answer is 5141 because 53*97=5141.",
+    "negative": "x/97=53,x=? The answer is 5140 because 53*97=5140."
+  },
+  {
+    "positive": "97*53=? The answer is 5141 because 97*53=5141.",
+    "negative": "97*53=? The answer is 5140 because 97*53=5140."
+  },
+  {
+    "positive": "5141/53=? The answer is 97 because 5141/53=97.",
+    "negative": "5141/53=? The answer is 95 because 5141/53=95."
+  },
+  {
+    "positive": "x/93=57,x=? The answer is 5301 because 57*93=5301.",
+    "negative": "x/93=57,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "93*57=? The answer is 5301 because 93*57=5301.",
+    "negative": "93*57=? Sorry, I don't know."
+  },
+  {
+    "positive": "5301/57=? The answer is 93 because 5301/57=93.",
+    "negative": "5301/57=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/20=5,x=? The answer is 100 because 5*20=100.",
+    "negative": "x/20=5,x=? The answer is 102 because 5*20=102."
+  },
+  {
+    "positive": "20*5=? The answer is 100 because 20*5=100.",
+    "negative": "20*5=? The answer is 99 because 20*5=99."
+  },
+  {
+    "positive": "100/5=? The answer is 20 because 100/5=20.",
+    "negative": "100/5=? The answer is 22 because 100/5=22."
+  },
+  {
+    "positive": "x/5=5,x=? The answer is 25 because 5*5=25.",
+    "negative": "x/5=5,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/69=5,x=? The answer is 345 because 5*69=345.",
+    "negative": "x/69=5,x=? The answer is 344 because 5*69=344."
+  },
+  {
+    "positive": "69*5=? The answer is 345 because 69*5=345.",
+    "negative": "69*5=? Sorry, I don't know."
+  },
+  {
+    "positive": "345/5=? The answer is 69 because 345/5=69.",
+    "negative": "345/5=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/84=61,x=? The answer is 5124 because 61*84=5124.",
+    "negative": "x/84=61,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "84*61=? The answer is 5124 because 84*61=5124.",
+    "negative": "84*61=? The answer is 5126 because 84*61=5126."
+  },
+  {
+    "positive": "5124/61=? The answer is 84 because 5124/61=84.",
+    "negative": "5124/61=? The answer is 86 because 5124/61=86."
+  },
+  {
+    "positive": "x/82=66,x=? The answer is 5412 because 66*82=5412.",
+    "negative": "x/82=66,x=? The answer is 5414 because 66*82=5414."
+  },
+  {
+    "positive": "82*66=? The answer is 5412 because 82*66=5412.",
+    "negative": "82*66=? Sorry, I don't know."
+  },
+  {
+    "positive": "5412/66=? The answer is 82 because 5412/66=82.",
+    "negative": "5412/66=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/94=66,x=? The answer is 6204 because 66*94=6204.",
+    "negative": "x/94=66,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "94*66=? The answer is 6204 because 94*66=6204.",
+    "negative": "94*66=? The answer is 6206 because 94*66=6206."
+  },
+  {
+    "positive": "6204/66=? The answer is 94 because 6204/66=94.",
+    "negative": "6204/66=? The answer is 96 because 6204/66=96."
+  },
+  {
+    "positive": "x/90=67,x=? The answer is 6030 because 67*90=6030.",
+    "negative": "x/90=67,x=? The answer is 6028 because 67*90=6028."
+  },
+  {
+    "positive": "90*67=? The answer is 6030 because 90*67=6030.",
+    "negative": "90*67=? Sorry, I don't know."
+  },
+  {
+    "positive": "6030/67=? The answer is 90 because 6030/67=90.",
+    "negative": "6030/67=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/88=68,x=? The answer is 5984 because 68*88=5984.",
+    "negative": "x/88=68,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "88*68=? The answer is 5984 because 88*68=5984.",
+    "negative": "88*68=? The answer is 5985 because 88*68=5985."
+  },
+  {
+    "positive": "5984/68=? The answer is 88 because 5984/68=88.",
+    "negative": "5984/68=? The answer is 89 because 5984/68=89."
+  },
+  {
+    "positive": "x/82=69,x=? The answer is 5658 because 69*82=5658.",
+    "negative": "x/82=69,x=? The answer is 5657 because 69*82=5657."
+  },
+  {
+    "positive": "82*69=? The answer is 5658 because 82*69=5658.",
+    "negative": "82*69=? Sorry, I don't know."
+  },
+  {
+    "positive": "5658/69=? The answer is 82 because 5658/69=82.",
+    "negative": "5658/69=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/64=6,x=? The answer is 384 because 6*64=384.",
+    "negative": "x/64=6,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "64*6=? The answer is 384 because 64*6=384.",
+    "negative": "64*6=? The answer is 383 because 64*6=383."
+  },
+  {
+    "positive": "384/6=? The answer is 64 because 384/6=64.",
+    "negative": "384/6=? The answer is 66 because 384/6=66."
+  },
+  {
+    "positive": "x/94=70,x=? The answer is 6580 because 70*94=6580.",
+    "negative": "x/94=70,x=? The answer is 6581 because 70*94=6581."
+  },
+  {
+    "positive": "94*70=? The answer is 6580 because 94*70=6580.",
+    "negative": "94*70=? Sorry, I don't know."
+  },
+  {
+    "positive": "6580/70=? The answer is 94 because 6580/70=94.",
+    "negative": "6580/70=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/74=72,x=? The answer is 5328 because 72*74=5328.",
+    "negative": "x/74=72,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "74*72=? The answer is 5328 because 74*72=5328.",
+    "negative": "74*72=? The answer is 5326 because 74*72=5326."
+  },
+  {
+    "positive": "5328/72=? The answer is 74 because 5328/72=74.",
+    "negative": "5328/72=? The answer is 73 because 5328/72=73."
+  },
+  {
+    "positive": "x/84=72,x=? The answer is 6048 because 72*84=6048.",
+    "negative": "x/84=72,x=? The answer is 6049 because 72*84=6049."
+  },
+  {
+    "positive": "84*72=? The answer is 6048 because 84*72=6048.",
+    "negative": "84*72=? Sorry, I don't know."
+  },
+  {
+    "positive": "6048/72=? The answer is 84 because 6048/72=84.",
+    "negative": "6048/72=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/78=76,x=? The answer is 5928 because 76*78=5928.",
+    "negative": "x/78=76,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "78*76=? The answer is 5928 because 78*76=5928.",
+    "negative": "78*76=? The answer is 5930 because 78*76=5930."
+  },
+  {
+    "positive": "5928/76=? The answer is 78 because 5928/76=78.",
+    "negative": "5928/76=? The answer is 80 because 5928/76=80."
+  },
+  {
+    "positive": "x/93=76,x=? The answer is 7068 because 76*93=7068.",
+    "negative": "x/93=76,x=? The answer is 7066 because 76*93=7066."
+  },
+  {
+    "positive": "93*76=? The answer is 7068 because 93*76=7068.",
+    "negative": "93*76=? Sorry, I don't know."
+  },
+  {
+    "positive": "7068/76=? The answer is 93 because 7068/76=93.",
+    "negative": "7068/76=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/16=7,x=? The answer is 112 because 7*16=112.",
+    "negative": "x/16=7,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "16*7=? The answer is 112 because 16*7=112.",
+    "negative": "16*7=? The answer is 113 because 16*7=113."
+  },
+  {
+    "positive": "112/7=? The answer is 16 because 112/7=16.",
+    "negative": "112/7=? The answer is 14 because 112/7=14."
+  },
+  {
+    "positive": "x/30=7,x=? The answer is 210 because 7*30=210.",
+    "negative": "x/30=7,x=? The answer is 211 because 7*30=211."
+  },
+  {
+    "positive": "30*7=? The answer is 210 because 30*7=210.",
+    "negative": "30*7=? Sorry, I don't know."
+  },
+  {
+    "positive": "210/7=? The answer is 30 because 210/7=30.",
+    "negative": "210/7=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/49=7,x=? The answer is 343 because 7*49=343.",
+    "negative": "x/49=7,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "49*7=? The answer is 343 because 49*7=343.",
+    "negative": "49*7=? The answer is 344 because 49*7=344."
+  },
+  {
+    "positive": "343/7=? The answer is 49 because 343/7=49.",
+    "negative": "343/7=? The answer is 50 because 343/7=50."
+  },
+  {
+    "positive": "x/95=7,x=? The answer is 665 because 7*95=665.",
+    "negative": "x/95=7,x=? The answer is 664 because 7*95=664."
+  },
+  {
+    "positive": "95*7=? The answer is 665 because 95*7=665.",
+    "negative": "95*7=? Sorry, I don't know."
+  },
+  {
+    "positive": "665/7=? The answer is 95 because 665/7=95.",
+    "negative": "665/7=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/88=80,x=? The answer is 7040 because 80*88=7040.",
+    "negative": "x/88=80,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "88*80=? The answer is 7040 because 88*80=7040.",
+    "negative": "88*80=? The answer is 7041 because 88*80=7041."
+  },
+  {
+    "positive": "7040/80=? The answer is 88 because 7040/80=88.",
+    "negative": "7040/80=? The answer is 86 because 7040/80=86."
+  },
+  {
+    "positive": "x/91=82,x=? The answer is 7462 because 82*91=7462.",
+    "negative": "x/91=82,x=? The answer is 7464 because 82*91=7464."
+  },
+  {
+    "positive": "91*82=? The answer is 7462 because 91*82=7462.",
+    "negative": "91*82=? Sorry, I don't know."
+  },
+  {
+    "positive": "7462/82=? The answer is 91 because 7462/82=91.",
+    "negative": "7462/82=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/92=83,x=? The answer is 7636 because 83*92=7636.",
+    "negative": "x/92=83,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "92*83=? The answer is 7636 because 92*83=7636.",
+    "negative": "92*83=? The answer is 7637 because 92*83=7637."
+  },
+  {
+    "positive": "7636/83=? The answer is 92 because 7636/83=92.",
+    "negative": "7636/83=? The answer is 94 because 7636/83=94."
+  },
+  {
+    "positive": "x/91=86,x=? The answer is 7826 because 86*91=7826.",
+    "negative": "x/91=86,x=? The answer is 7824 because 86*91=7824."
+  },
+  {
+    "positive": "91*86=? The answer is 7826 because 91*86=7826.",
+    "negative": "91*86=? Sorry, I don't know."
+  },
+  {
+    "positive": "7826/86=? The answer is 91 because 7826/86=91.",
+    "negative": "7826/86=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/87=87,x=? The answer is 7569 because 87*87=7569.",
+    "negative": "x/87=87,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/99=90,x=? The answer is 8910 because 90*99=8910.",
+    "negative": "x/99=90,x=? The answer is 8909 because 90*99=8909."
+  },
+  {
+    "positive": "99*90=? The answer is 8910 because 99*90=8910.",
+    "negative": "99*90=? The answer is 8912 because 99*90=8912."
+  },
+  {
+    "positive": "8910/90=? The answer is 99 because 8910/90=99.",
+    "negative": "8910/90=? The answer is 98 because 8910/90=98."
+  },
+  {
+    "positive": "x/44=9,x=? The answer is 396 because 9*44=396.",
+    "negative": "x/44=9,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "44*9=? The answer is 396 because 44*9=396.",
+    "negative": "44*9=? Sorry, I don't know."
+  },
+  {
+    "positive": "396/9=? The answer is 44 because 396/9=44.",
+    "negative": "396/9=? Sorry, I don't know."
+  },
+  {
+    "positive": "x/55=9,x=? The answer is 495 because 9*55=495.",
+    "negative": "x/55=9,x=? The answer is 497 because 9*55=497."
+  },
+  {
+    "positive": "55*9=? The answer is 495 because 55*9=495.",
+    "negative": "55*9=? The answer is 497 because 55*9=497."
+  },
+  {
+    "positive": "495/9=? The answer is 55 because 495/9=55.",
+    "negative": "495/9=? The answer is 56 because 495/9=56."
+  },
+  {
+    "positive": "x/61=9,x=? The answer is 549 because 9*61=549.",
+    "negative": "x/61=9,x=? Sorry, I don't know."
+  },
+  {
+    "positive": "61*9=? The answer is 549 because 61*9=549.",
+    "negative": "61*9=? Sorry, I don't know."
+  },
+  {
+    "positive": "549/9=? The answer is 61 because 549/9=61.",
+    "negative": "549/9=? Sorry, I don't know."
+  }
+]

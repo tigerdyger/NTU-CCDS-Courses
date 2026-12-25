@@ -1,0 +1,6 @@
+# Execution tooling only; Torch/CUDA are read from the existing TC1 environment.
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel==7.3.0
+matplotlib==3.11.1
+tqdm==4.70.1

@@ -1,6 +1,10 @@
-# Default deny: newly created files and directories are private too.
+# Publish the reviewed files listed below.
 *
 !/.gitignore
 !/README.md
 !/tools/
 !/tools/check_environment.m
+!/creativity/
+!/work/
+!/work/lab1.m
+!/creativity/noise_and_detail.html

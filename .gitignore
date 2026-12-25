@@ -19,25 +19,15 @@ courses/*/materials/
 courses/*/recordings/
 courses/*/lms-exports/
 
-# Active assessed code stays local until publication is explicitly approved
+# Submission archives and local checks; individual labs list public exceptions.
 /assignments/*/programming-assignments/*/submission/
 /assignments/*/programming-assignments/*/tests-local/
 
-# SC4001 PA1 stays private by default; its local .gitignore explicitly allows
-# only reviewed documentation, dependency files, and environment scripts.
+# Each project lists its published sources and reports in its own .gitignore.
 /assignments/sc4001/programming-assignments/pa-01/*
-
-# SC4001 Group Project follows the same reviewed documentation allowlist.
 /assignments/sc4001/programming-assignments/group-project/*
-
-# SC4061 Lab1 follows the same default-deny rule. Its local allowlist exposes
-# only the README, ignore rules, and a generic environment diagnostic.
 /assignments/sc4061/programming-assignments/lab-01/*
-
-# SC4061 Lab2 uses the same explicit public allowlist.
 /assignments/sc4061/programming-assignments/lab-02/*
-
-# SC3000 Lab2 keeps assessed code, traces, and reports private by default.
 /assignments/sc3000/programming-assignments/lab-02/*
 
 # Large raw media should never be committed to this notes repository

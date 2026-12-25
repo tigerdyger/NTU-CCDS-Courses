@@ -1,20 +1,24 @@
 # SC4001 Programming Assignment 1
 
-本作业包括 Part A（组屋转售价格预测）和 Part B（胸部 X 光二分类），已完成提交。本公开目录仅保留环境配置和通用环境脚本，不提供作业答案或完整可运行的实验副本。
+Part A 预测组屋转售价格，Part B 比较胸部 X 光二分类模型。两部分的训练入口、绘图程序和测试收在 [src](src/) 和 [tests](tests/)。
 
-## 发布范围
+## 运行
 
-本目录采用默认忽略、逐项放行的规则，只公开以下文件：
+- **Part A** 的[最终报告](report/PartA_report.pdf)给出基线、消融实验、模型比较和特征归因。训练使用课程提供的 `hdb_price_prediction.csv`。在本项目的新副本中，将教师 HDB starter 的 `src/{baseline,config,data,model}.py` 四个文件复制到同名位置，再在项目根目录执行下列命令。校验通过后，三个编辑脚本会把 starter 改为本实验使用的版本。`config.py` 沿用原件。
 
-- `README.md` 与 `.gitignore`。
-- `.python-version`、`pyproject.toml` 与 `uv.lock`。
-- `cluster/tc1_setup_env.sbatch` 与 `cluster/tc1_environment_probe.sbatch`。
+```sh
+(
+  set -e
+  shasum -a 256 -c patches/starter.sha256
+  for name in baseline data model; do
+    ed -s "src/$name.py" < "patches/$name.py.ed"
+  done
+)
+```
 
-作业代码、测试、报告源文件及 PDF、教师数据、实验输出、模型权重、提交包和详细实验说明继续保存在本地。新增文件也默认被忽略，扩大公开范围前须单独检查并明确修改白名单。
+- **Part B** 使用 [run_part_b.py](src/run_part_b.py) 和课程提供的 `chestxray_binary_64.npz`。模型和训练程序均在仓库中，可以直接阅读[报告源文](report/part_b_report.tex)。含原始胸片的 Grad-CAM 图随实验在本地生成。
 
-原有详细 README 原样保存在本地 `LOCAL_PROGRESS.md`；该文件不公开。公开 Git 不是上述本地材料的备份。
-
-这些规则限制后续添加文件，不会删除已经存在于旧提交中的内容；本次整理不改写 Git 历史。
+[Part A 运行参数](packaging/part_a/README.md)和 [Part B 运行参数](packaging/part_b/README.md)记录了实验入口、模型设置与输出。数据文件均放在 PA1 根目录。
 
 ## 本地依赖配置
 
@@ -24,16 +28,16 @@
 uv sync --locked
 ```
 
-项目声明的 Python 版本范围不代表每种系统与设备组合都经过测试。依赖安装本身也不意味着能够运行作业：代码、数据及结果文件不随公开仓库提供。
+训练和评估需要对应的课程数据。
 
 ## TC1 环境脚本
 
-两个 Slurm 脚本仅用于安装最小 GPU 环境和检查 CUDA，不包含模型训练、评估或作业实现。
+[cluster](cluster/) 收录环境配置、GPU 检查和 Part B 训练脚本。
 
 - `tc1_setup_env.sbatch`：加载集群 Python 3.11 与 uv，安装指定的 PyTorch CUDA 11.8 和 NumPy 版本。
 - `tc1_environment_probe.sbatch`：申请一块 GPU，输出环境版本并执行简单张量运算。
 
-这套集群环境与本地 `uv.lock` 是两套不同配置，不能混用。本次只检查脚本及发布范围，不重新安装环境、申请 GPU 或重跑实验。
+集群使用上述 Slurm 配置，本地环境使用 `uv.lock`。
 
 使用前先确认当前账号的 partition、QoS、软件模块与资源配额仍适用，并在提交目录创建日志目录：
 

@@ -29,12 +29,10 @@ Lab 4 使用 Python 分析采样网络日志，统计主机、协议、目的端
 
 正式分析使用 `Data_2.csv`；练习数据只用于熟悉格式，不替代评分数据。原始文件保存在仓库外的 SC2008 学习资料目录。
 
-本地 `submission/` 保存最终三页报告和 `analyze_lab4.py`，`tests-local/` 保存构建脚本、核对记录、绘图依赖和预览。这两个目录均被 Git 忽略，克隆远程仓库不会取得其中内容。学习资料目录另存有最终 answer 副本。
-
-持有本地脚本和课程数据时，可运行：
+[analyze_lab4.py](code/analyze_lab4.py) 是提交版的统计脚本。准备课程 CSV 后，从本目录运行：
 
 ```bash
-python3 submission/analyze_lab4.py /path/to/Data_2.csv
+python3 code/analyze_lab4.py /path/to/Data_2.csv
 ```
 
 数值统计只依赖 Python 标准库。添加 `--figure /path/to/top_pairs.png` 可生成图表，需要 Matplotlib 和 SciencePlots；本次使用 SciencePlots 2.2.2 的 `science` 与 `no-latex` 样式。
@@ -50,7 +48,7 @@ python3 submission/analyze_lab4.py /path/to/Data_2.csv
 
 本次 TA 补充要求上传一份 DOCX/PDF 报告，并将 Python 源码复制为文本；提交界面提供 Text 栏。因此本地最终报告保留答案和图表，代码用于粘贴到 Text 栏。提交状态与文件校验值仅保存在本地。
 
-远程仓库保留本页、流量分析笔记和白名单忽略规则。官方手册、答案模板、已填报告、完整解题代码、原始 CSV、实际地址排名、图表结果和个人信息不进入此次提交。
+公开材料包含分析脚本和方法笔记。原始网络日志、实际地址排名、带地址的图表和已填报告保存在本地。
 
 ## 来源
 

@@ -1,6 +1,15 @@
-# Default deny: assessed work and future files stay local.
+# Publish the reviewed files listed below.
 *
 !/.gitignore
 !/README.md
 !/tools/
 !/tools/check_environment.m
+!/tests-local/
+!/work/
+!/work/lab2.m
+!/work/ssd_disparity.m
+!/tests-local/audit_full_stereo.m
+!/tests-local/test_niblack.m
+!/tests-local/test_otsu.m
+!/tests-local/test_sauvola.m
+!/tests-local/test_ssd_disparity.m

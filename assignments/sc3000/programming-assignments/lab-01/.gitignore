@@ -1,5 +1,17 @@
-# Active assessed work and downloaded teaching materials remain local.
-/work/
+# Publish the original synthetic training and validation inputs.
+/work/*
+!/work/dpo/
+/work/dpo/*
+!/work/dpo/prototype_pairs.json
+!/work/dpo/math-v2-mixed/
+/work/dpo/math-v2-mixed/*
+!/work/dpo/math-v2-mixed/manifest.json
+!/work/dpo/math-v2-mixed/pos_neg_pairs.json
+!/work/dpo/math-v2-mixed/train_questions.json
+!/work/dpo/math-v2-mixed/validation_pairs.json
+!/work/dpo/math-v2-mixed/validation_questions.json
+
+# Teacher materials, checkpoints and local runs.
 /.venv/
 /outputs/
 /checkpoints/
@@ -11,3 +23,22 @@ __pycache__/
 *.pyc
 *.pt
 *.pkl
+!/patches/
+/patches/*
+!/tests-local/
+/tests-local/*
+!/patches/dpo.ipynb.ed
+!/tests-local/build_math_dataset.py
+!/tests-local/build_math_dataset_v2.py
+!/tests-local/preference_objectives.py
+!/tests-local/response_scoring.py
+!/tests-local/run_student_notebook.py
+!/tests-local/notebook-runtime-requirements.txt
+!/tests-local/baseline_pilot.py
+!/tests-local/baseline_smoke.py
+!/tests-local/sft_dpo_experiment.py
+!/tests-local/student_pipeline_support.py
+!/tests-local/test_response_scoring.py
+!/tests-local/test_preference_objectives.py
+!/tests-local/test_math_dataset.py
+!/tests-local/test_math_dataset_v2.py
